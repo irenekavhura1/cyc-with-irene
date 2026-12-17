@@ -417,6 +417,50 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
 .cover{box-shadow:0 18px 40px rgba(13,27,61,.3),inset 0 0 0 3px rgba(247,193,0,.35)}
 .tbl{max-width:540px}
 .chair.me .cb,.chair.me .cs2{fill:rgba(247,193,0,.2)}
+
+/* v6 */
+.backb{display:inline-flex;align-items:center;gap:8px;border:1px solid #c5d1e6;background:#fff;color:var(--navy);font-weight:600;font-size:14px;border-radius:999px;padding:7px 16px 7px 12px;cursor:pointer;margin:-8px 0 18px}
+.backb em{font-style:normal}.backb:hover{background:#eef3fa}
+.btn.sm{padding:7px 14px;font-size:13.5px;margin-bottom:12px}
+.btn.ghost.sm{color:#dbe6f7;border-color:rgba(255,255,255,.35)}
+.pledge{margin-top:20px;display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;align-items:center;background:radial-gradient(500px 300px at 90% 10%,rgba(247,193,0,.22),transparent 60%),linear-gradient(135deg,#1a1458,#123889);border-radius:22px;padding:30px;color:#fff;border:1px solid #2a3f95;box-shadow:var(--sh);overflow:hidden}
+.pledge h2{color:#fff;font-size:clamp(24px,3vw,32px);margin:4px 0 6px}.pledge p{color:#d5e2f5;font-size:15px}
+.pl-row{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.pl-row input{flex:1;min-width:150px;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff;font-size:16px}
+.pl-row input::placeholder{color:#b7c6e6}
+.mic{width:46px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:10px;cursor:pointer;display:grid;place-items:center}
+.mic:hover{background:rgba(255,255,255,.2)}.mic.on{background:#ee4856;border-color:#ee4856;animation:pls2 1.2s infinite}
+@keyframes pls2{50%{box-shadow:0 0 0 10px rgba(238,72,86,.25)}}
+.pl-hint{min-height:20px;margin-top:8px;font-size:13.5px!important;color:#ffe9a0!important}
+.pl-stage{min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:rgba(6,14,40,.45);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:22px;position:relative}
+.pl-idle{opacity:.6}
+.pl-stage .ln{display:block;margin:2px 0}
+.pl-stage .w{display:inline-block;opacity:0;animation:wpop .6s cubic-bezier(.2,1.5,.4,1) forwards}
+@keyframes wpop{0%{opacity:0;transform:translateY(18px) scale(.6)}100%{opacity:1;transform:none}}
+.pl-stage .l1{font:600 clamp(22px,2.6vw,30px) Newsreader,serif;color:#fff}
+.pl-stage .l2{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#8fd3f4;margin-top:10px}
+.pl-stage .l3{font:500 clamp(17px,2vw,21px) Newsreader,serif;color:#e6eefc}
+.pl-stage .l4{font:600 clamp(44px,6vw,68px)/1 Newsreader,serif;color:var(--gold);text-shadow:0 0 28px rgba(247,193,0,.65);margin:4px 0}
+.pl-stage .l5{font:600 clamp(16px,1.9vw,20px) Newsreader,serif;color:#fff}
+.pl-stage .l6{font:700 clamp(15px,1.8vw,19px) Inter,sans-serif;color:var(--gold);letter-spacing:.04em;position:relative;padding-bottom:6px}
+.pl-stage .l6:after{content:"";position:absolute;left:10%;right:10%;bottom:0;height:3px;border-radius:2px;background:linear-gradient(90deg,#e30613,#f7c100,#4fa82e,#0095da);transform:scaleX(0);animation:ul .8s ease forwards;animation-delay:var(--ud,3s)}
+@keyframes ul{to{transform:scaleX(1)}}
+.pl-act{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:16px;opacity:0;animation:wpop .5s forwards;animation-delay:var(--ad,3.4s)}
+.pl-act .btn{padding:8px 14px;font-size:13.5px}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:90}
+.cele{position:fixed;inset:0;z-index:85;display:grid;place-items:center;background:rgba(6,14,40,.5);padding:20px}
+.cele[hidden]{display:none}
+.cele .cc{position:relative;width:min(420px,100%);text-align:center;background:linear-gradient(160deg,#0a1a46,#123889);color:#fff;border-radius:22px;padding:34px 26px 28px;border:2px solid var(--gold);box-shadow:0 0 0 8px rgba(247,193,0,.15),0 30px 70px rgba(0,0,0,.45);animation:bpop .7s cubic-bezier(.2,1.6,.4,1)}
+@keyframes bpop{0%{transform:scale(.3) rotate(-8deg);opacity:0}100%{transform:none;opacity:1}}
+.cele h3{font:600 clamp(32px,6vw,42px)/1.1 Newsreader,serif;color:var(--gold);margin:10px 0 8px;text-shadow:0 0 24px rgba(247,193,0,.5)}
+.cele p{color:#d5e2f5;margin-bottom:14px}
+.cele .crib{font:600 18px/1.3 Newsreader,serif;border-top:1px solid rgba(255,255,255,.2);border-bottom:1px solid rgba(255,255,255,.2);padding:12px 0;margin-bottom:18px}.cele .crib b{color:var(--gold)}
+.cele .cx{position:absolute;right:14px;top:6px;border:0;background:none;color:#bcd0ee;font-size:28px;cursor:pointer}
+.cstar{width:70px;height:70px;margin:0 auto;background:var(--gold);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);animation:spinst 2.4s ease-in-out infinite;filter:drop-shadow(0 0 12px rgba(247,193,0,.8))}
+@keyframes spinst{50%{transform:rotate(14deg) scale(1.12)}}
+@media (max-width:900px){.pledge{grid-template-columns:1fr;padding:22px}}
+@media (prefers-reduced-motion:reduce){.pl-stage .w,.pl-act{animation:none;opacity:1}.cele .cc,.cstar{animation:none}}
+.pl-stage .w{margin:0 .15em}
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
@@ -459,6 +503,22 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
     <div class="mwel" id="wel"><p class="wbig">Welcome.</p><p>Choose a country and this space speaks to what matters there. The line from Namibia reaches whichever country you pick.</p></div>
   </div>
 
+
+  <div class="pledge" id="pledge">
+    <div class="pl-in">
+      <div class="eyebrow lt">Say hello</div>
+      <h2>Make it personal</h2>
+      <p>Type your name, or tap the microphone and say it. Then watch.</p>
+      <div class="pl-row">
+        <input id="pl-name" type="text" placeholder="Your name" maxlength="40" autocomplete="given-name" aria-label="Your name">
+        <button id="pl-mic" class="mic" type="button" aria-label="Say your name" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V22h2v-3.1A7 7 0 0 0 19 12z" fill="currentColor"/></svg></button>
+        <button class="btn gold" id="pl-go" type="button">Say hello</button>
+      </div>
+      <p class="pl-hint" id="pl-hint" role="status"></p>
+    </div>
+    <div class="pl-stage" id="pl-stage" aria-live="polite"><p class="pl-idle">Your hello will appear here.</p></div>
+  </div>
+
   <div class="grid g3 steps">
     <a href="#journey" data-v="journey" class="step1"><span class="n">1</span><h3>Collect your passport</h3><p>Five questions, five stamps. A small journey through the issues that matter to young people.</p><span class="go">Start the journey &rarr;</span></a>
     <a href="#seat" data-v="seat" class="step2"><span class="n">2</span><h3>Look at the empty chair</h3><p>One seat at the table is empty. See what the office really involves.</p><span class="go">Open the seat &rarr;</span></a>
@@ -475,6 +535,7 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
 
 <!-- JOURNEY -->
 <section class="view" id="v-journey">
+  <button class="backb" type="button" data-back><span aria-hidden="true">&larr;</span> <em>Back</em></button>
   <div class="ph"><div class="eyebrow">The journey</div><h2>Your Commonwealth passport</h2><p>Open the passport, answer five questions and collect a stamp for each. Then clear four checkpoints, the barriers that stop good ideas.</p></div>
   <div class="grid jgrid">
     <div class="pbook">
@@ -498,6 +559,7 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
         <h3>The invisible barriers</h3><p class="sub">A young delegate has a strong policy idea. What stands in the way? Open each checkpoint to see how the CYC can respond.</p>
         <div class="bgrid" id="bgrid"></div>
         <div class="bcount" id="bcount">0 of 4 cleared</div><div class="bout" id="bout"></div>
+        <button class="btn sec" type="button" id="back-stamps" style="margin-top:14px">&larr; Back to stamps</button>
       </div>
     </div>
   </div>
@@ -506,6 +568,7 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
 
 <!-- SEAT -->
 <section class="view" id="v-seat">
+  <button class="backb" type="button" data-back><span aria-hidden="true">&larr;</span> <em>Back</em></button>
   <div class="ph"><div class="eyebrow">The seat</div><h2>One chair at the table is empty</h2><p>The office of Vice-Chairperson, Policy and Advocacy. Tap the glowing chair to see what it asks of the person who sits in it.</p></div>
   <div class="seatcard" id="seatcard">
     <div class="tbl">
@@ -522,6 +585,7 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
     <div class="sright">
       <div id="sinv" class="inv"><div class="pulse"></div><h3>Tap the chair</h3><p>It is glowing for a reason. Behind it is the real job: nine responsibilities, twenty hours a week, and a record that members can check.</p><button class="btn gold" id="seatbtn" type="button">Open the seat</button></div>
       <div id="sopen" hidden>
+        <button class="btn ghost sm" type="button" id="seatclose">&larr; Back to the empty chair</button>
         <div class="seg dk" id="sseg" role="tablist"><button class="on" data-s="office">The office</button><button data-s="bring">What I will bring</button><button data-s="acc">Hold me accountable</button></div>
         <div id="s-office"><div class="hrs"><b>20 hours</b><span>a week, at least. The office is voluntary.</span></div><div class="resp" id="resp"></div></div>
         <div id="s-bring" hidden>
@@ -545,6 +609,7 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
 
 <!-- ABOUT -->
 <section class="view" id="v-about">
+  <button class="backb" type="button" data-back><span aria-hidden="true">&larr;</span> <em>Back</em></button>
   <div class="ph"><div class="eyebrow">Meet Irene</div><h2>Who is asking to represent you?</h2><p>Six short chapters, then a few moments from the rooms where I have been learning to speak for young people.</p></div>
   <div class="card chap">
     <div class="ctabs" id="ctabs" role="tablist" aria-label="Chapters"></div>
@@ -564,6 +629,7 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
 
 <!-- MANIFESTO -->
 <section class="view" id="v-manifesto">
+  <button class="backb" type="button" data-back><span aria-hidden="true">&larr;</span> <em>Back</em></button>
   <div class="ph"><div class="eyebrow">Manifesto</div><h2>Policy that outlasts us</h2><p>Where I am coming from, what needs fixing, what I will do and why your vote matters.</p></div>
   <div class="seg" id="mseg" role="tablist"><button class="on" data-m="commit">Three commitments</button><button data-m="hold">Hold me to it</button><button data-m="read">Read the document</button></div>
   <div id="m-commit"><div class="grid g3 cmgrid" id="cmgrid"></div></div>
@@ -593,6 +659,7 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
 
 <!-- VOICE -->
 <section class="view" id="v-voice">
+  <button class="backb" type="button" data-back><span aria-hidden="true">&larr;</span> <em>Back</em></button>
   <div class="ph"><div class="eyebrow">Your voice</div><h2>Tell me what matters where you are</h2><p>Two ways to add your voice. Everything you add is collected into one message that you can send to me from the Say hello page.</p></div>
   <div class="vtop">
     <div class="seg" id="vseg" role="tablist" style="margin:0"><button class="on" data-p="wall">56 voices</button><button data-p="cap">Letter to 2028</button></div>
@@ -620,6 +687,7 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
 
 <!-- CONTACT -->
 <section class="view" id="v-contact">
+  <button class="backb" type="button" data-back><span aria-hidden="true">&larr;</span> <em>Back</em></button>
   <div class="ph"><div class="eyebrow">Say hello</div><h2>Send a message to Irene</h2><p>Everything you added in the other sections, plus any question you want to ask me, goes in one message. I read every one.</p></div>
   <div class="grid g12">
     <form class="card" id="msg" novalidate>
@@ -661,6 +729,8 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
   <div class="mdots" id="mdots" aria-label="Discoveries"></div>
   <a class="btn gold" id="more-go" href="#journey" data-v="journey">Take me there</a>
 </div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div class="cele" id="cele" role="dialog" aria-live="polite" hidden><div class="cc"><button class="cx" id="celex" aria-label="Close">&times;</button><div class="cstar" aria-hidden="true"></div><h3 id="cele-h">Almost there!</h3><p id="cele-p"></p><div class="crib">Irene for Vice-Chairperson,<br><b>Policy and Advocacy</b></div><button class="btn gold" id="cele-ok" type="button">Keep going</button></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <div class="vm" id="vm" role="dialog" aria-label="Video" aria-hidden="true"><div class="in"><button class="x" id="vx" aria-label="Close video">&times;</button><video id="vv" controls playsinline preload="none"></video><div class="cap" id="vcap"></div></div></div>
@@ -697,7 +767,7 @@ var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)')
 var RCOUNT = {}; CD.forEach(function(c){ RCOUNT[c[1]] = (RCOUNT[c[1]]||0) + 1; });
 var BYNAME = {}; CD.forEach(function(c,i){ BYNAME[c[0]] = i; });
 var RCOL = {'Africa':'#f89c2f','Asia':'#09aee4','Caribbean and Americas':'#ee4856','Europe':'#9a86f5','Pacific':'#00d0c0'};
-var S = { country:'', ans:{}, stamps:{}, seat:{}, seatOwn:'', wall:null, region:'', seen:[], opened:false, seatOpened:false, checks:{}, filter:'', badges:{}, holdSeen:false, capSeen:false, sent:false };
+var S = { country:'', ans:{}, stamps:{}, seat:{}, seatOwn:'', wall:null, region:'', seen:[], opened:false, seatOpened:false, checks:{}, filter:'', badges:{}, holdSeen:false, pledged:false, capSeen:false, sent:false };
 var visited = {};
 
 /* ----- toast ----- */
@@ -711,8 +781,13 @@ document.querySelectorAll('.view .card,.view .fact,.steps a,.cmc,.mapcard,.seatc
 /* ----- routing ----- */
 var VIEWS = ['home','journey','seat','about','manifesto','voice','contact'];
 var ALIAS = {role:'seat', passport:'journey'};
+var NAMES = {home:'home',journey:'the journey',seat:'the seat',about:'Meet Irene',manifesto:'the manifesto',voice:'your voice',contact:'Say hello'};
+var stack = [], curV = null, backing = false;
 function show(v){
   v = ALIAS[v] || v; if (VIEWS.indexOf(v) < 0) v = 'home';
+  if (curV && curV !== v && !backing) stack.push(curV); backing = false; curV = v;
+  var pv = stack.length ? stack[stack.length - 1] : 'home';
+  document.querySelectorAll('[data-back] em').forEach(function(e){ e.textContent = 'Back to ' + NAMES[pv]; });
   VIEWS.forEach(function(k){ $('v-' + k).classList.toggle('on', k === v); });
   document.querySelectorAll('#nav a').forEach(function(a){ a.classList.toggle('on', a.getAttribute('data-v') === v); });
   $('nav').classList.remove('open'); $('menu').setAttribute('aria-expanded','false');
@@ -722,6 +797,7 @@ function show(v){
   if (v === 'voice' && S.country) renderTiles();
   scheduleMore();
 }
+document.querySelectorAll('[data-back]').forEach(function(b){ b.onclick = function(){ var p = stack.pop() || 'home'; if (p === curV) p = 'home'; backing = true; if (location.hash === '#' + p) route(); else location.hash = '#' + p; }; });
 function route(){ show((location.hash || '#home').slice(1)); }
 addEventListener('hashchange', route);
 document.addEventListener('click', function(e){
@@ -842,7 +918,7 @@ function showCh(i){
   var c = CH_[i], pn = $('cpanel'); pn.innerHTML = '';
   var ph = el('div'); var im = el('img'); im.src = c.img; im.alt = c.cap || c.n; ph.appendChild(im); if (c.cap) ph.appendChild(el('div','cap',c.cap)); pn.appendChild(ph);
   var tx = el('div'); tx.appendChild(el('div','eyebrow','Chapter ' + (i+1) + ' \u00b7 ' + c.t)); tx.appendChild(el('h3','',c.n)); c.p.forEach(function(t){ tx.appendChild(el('p','',t)); });
-  var nb = el('button','btn sec', i < CH_.length - 1 ? 'Next chapter' : 'Back to the start'); nb.type = 'button'; nb.style.marginTop = '6px'; nb.onclick = function(){ showCh((i + 1) % CH_.length); }; tx.appendChild(nb); pn.appendChild(tx);
+  var nr = el('div'); nr.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;margin-top:6px'; if (i > 0){ var pb = el('button','btn sec','\u2190 Previous'); pb.type = 'button'; pb.onclick = function(){ showCh(i - 1); }; nr.appendChild(pb); } var nb = el('button','btn sec', i < CH_.length - 1 ? 'Next chapter \u2192' : 'Back to the start'); nb.type = 'button'; nb.onclick = function(){ showCh((i + 1) % CH_.length); }; nr.appendChild(nb); tx.appendChild(nr); pn.appendChild(tx);
 }
 CH_.forEach(function(c,i){ var b = el('button','ctab'); b.type = 'button'; b.setAttribute('role','tab'); b.appendChild(el('b','',String(i+1))); b.appendChild(document.createTextNode(c.n)); b.onclick = function(){ showCh(i); }; $('ctabs').appendChild(b); });
 showCh(0);
@@ -888,6 +964,7 @@ function openSeat(){
   if (open && !seatDone){ seatDone = true; S.seatOpened = true; fillResp(); checkBadges(); }
 }
 function fillResp(){ var r = $('resp'); r.innerHTML = ''; RESP.forEach(function(t,i){ var d = el('div'); d.appendChild(el('b','','0' + (i+1))); d.appendChild(document.createTextNode(t)); d.style.animationDelay = (i * .07) + 's'; r.appendChild(d); }); }
+$('seatclose').onclick = function(){ $('sopen').hidden = true; $('sinv').hidden = false; meChair.classList.remove('open'); };
 meChair.addEventListener('click', openSeat); meChair.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openSeat(); } }); $('seatbtn').onclick = openSeat;
 seg('sseg','data-s',function(k){ ['office','bring','acc'].forEach(function(n){ $('s-' + n).hidden = n !== k; }); if (k === 'office') fillResp(); });
 var ACC = ['Consulting delegates before taking positions','Publishing what was promised, delivered and outstanding','Using evidence in policy positions','Reporting to the General Assembly','Explaining decisions in plain language','Following up with institutions'];
@@ -972,6 +1049,7 @@ function renderStep(){
   if (!S.country){ var cs = el('div','fld'); cs.style.marginTop = '12px'; var l = el('label','', 'Your country'); l.setAttribute('for','j-sel'); var s2 = el('select'); s2.id = 'j-sel'; var o0 = el('option','','Choose your country'); o0.value = ''; s2.appendChild(o0); CD.forEach(function(cc){ var oo = el('option','',cc[0]); oo.value = cc[0]; s2.appendChild(oo); }); s2.onchange = function(){ if (s2.value) setCountry(s2.value); }; cs.appendChild(l); cs.appendChild(s2); box.appendChild(cs); }
 }
 seg('jseg','data-j',function(k){ $('j-stamps').hidden = k !== 'stamps'; $('j-check').hidden = k !== 'check'; });
+$('back-stamps').onclick = function(){ $('jseg').querySelector('[data-j=stamps]').click(); };
 
 /* ----- checkpoints ----- */
 var BR = [
@@ -998,9 +1076,64 @@ var BADGES = [
 ];
 var STAR = 'M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z';
 function paintBadges(){ var r = $('mrow'); r.innerHTML = ''; BADGES.forEach(function(b){ var d = el('div','bdg' + (S.badges[b.k] ? ' on' : '')); var s = sv('svg', {viewBox:'0 0 24 24'}); s.appendChild(sv('path', {d:STAR})); d.appendChild(s); d.appendChild(el('b','',b.n)); d.appendChild(el('small','',b.h)); r.appendChild(d); }); }
+var CELE = {}, celeQ = [];
+function celeCheck(){
+  var n = nStamps(), pct = Math.round((n + nChecks() + (S.seatOpened ? 1 : 0) + Math.min(S.seen.length, 5)) / 15 * 100);
+  var cn = S.country ? ' ' + S.country : '';
+  if (n >= 4 && !CELE.a){ CELE.a = 1; celebrate('Almost there!', n >= 5 ? 'One last push.' : 'One more stamp and your passport is complete.'); }
+  if (n >= 5 && !CELE.b){ CELE.b = 1; celebrate('Congratulations!', 'Your passport is complete. You have a stamp for every pillar.'); }
+  if (pct >= 80 && !CELE.c){ CELE.c = 1; celebrate('Almost there!', 'You are nearly at the end of the whole journey.'); }
+  if (pct >= 100 && !CELE.d){ CELE.d = 1; celebrate('You made it!', 'You explored the whole Commonwealth journey. Thank you.'); }
+}
+function celebrate(h, p){ celeQ.push([h, p]); if ($('cele').hidden) nextCele(); }
+var celeT;
+function nextCele(){ var x = celeQ.shift(); if (!x){ $('cele').hidden = true; return; } $('cele-h').textContent = x[0]; $('cele-p').textContent = x[1]; $('cele').hidden = false; confetti(); clearTimeout(celeT); celeT = setTimeout(closeCele, 7000); }
+function closeCele(){ clearTimeout(celeT); $('cele').hidden = true; if (celeQ.length) setTimeout(nextCele, 250); }
+$('celex').onclick = closeCele; $('cele-ok').onclick = closeCele; $('cele').addEventListener('click', function(e){ if (e.target === $('cele')) closeCele(); });
+/* confetti */
+var cfc = $('confetti'), cfx = cfc.getContext('2d'), cfp = [], cfRun = false;
+function confetti(n){
+  if (reduce) return; cfc.width = innerWidth; cfc.height = innerHeight; var cols = ['#e30613','#f7c100','#4fa82e','#0095da','#ffffff','#09aee4','#f89c2f'];
+  for (var i = 0; i < (n || 140); i++) cfp.push({x: innerWidth / 2 + (Math.random() - .5) * 200, y: innerHeight * .45, vx: (Math.random() - .5) * 15, vy: -Math.random() * 15 - 4, w: 6 + Math.random() * 6, h: 4 + Math.random() * 6, r: Math.random() * 6, vr: (Math.random() - .5) * .4, c: cols[i % cols.length], life: 0});
+  if (!cfRun){ cfRun = true; requestAnimationFrame(cfStep); }
+}
+function cfStep(){
+  cfx.clearRect(0,0,cfc.width,cfc.height);
+  cfp.forEach(function(p){ p.vy += .38; p.vx *= .992; p.x += p.vx; p.y += p.vy; p.r += p.vr; p.life++; cfx.save(); cfx.translate(p.x,p.y); cfx.rotate(p.r); cfx.fillStyle = p.c; cfx.globalAlpha = Math.max(0, 1 - p.life / 160); cfx.fillRect(-p.w/2,-p.h/2,p.w,p.h); cfx.restore(); });
+  cfp = cfp.filter(function(p){ return p.life < 160 && p.y < cfc.height + 20; });
+  if (cfp.length) requestAnimationFrame(cfStep); else { cfRun = false; cfx.clearRect(0,0,cfc.width,cfc.height); }
+}
+/* pledge */
+var plName = $('pl-name'), plStage = $('pl-stage'), plHint = $('pl-hint'), plT;
+function cleanName(s){ s = (s || '').replace(/[^\p{L}\p{M}' \-\.]/gu,'').trim().replace(/\s+/g,' ').slice(0,30); return s.replace(/(^|[\s\-'])(\p{L})/gu, function(m,a,b){ return a + b.toUpperCase(); }); }
+function pledgeText(nm){ return 'Hello, ' + nm + '. Remember, you and I are voting Irene for Vice-Chairperson, Policy and Advocacy.'; }
+function runPledge(){
+  var nm = cleanName(plName.value) || 'friend'; S.pledged = true; plHint.textContent = '';
+  plStage.innerHTML = ''; var d = 0;
+  function line(cls, words, step){ var l = el('span','ln ' + cls); words.forEach(function(w){ var s = el('span','w', w); s.style.animationDelay = d + 's'; d += step || .22; l.appendChild(s); }); plStage.appendChild(l); d += .15; return l; }
+  line('l1', ['Hello,', nm + '.']); line('l2', ['Remember']); line('l3', ['you','and','I','are','voting']); line('l4', ['Irene'], .3);
+  line('l5', ['for','Vice-Chairperson,']); var l6 = line('l6', ['Policy','and','Advocacy.']); l6.style.setProperty('--ud', (d - .3) + 's');
+  var act = el('div','pl-act'); act.style.setProperty('--ad', d + .1 + 's');
+  var hear = el('button','btn gold','Hear it'); hear.type = 'button'; hear.onclick = function(){ if (window.speechSynthesis){ speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(pledgeText(nm)); u.rate = .95; speechSynthesis.speak(u); } };
+  var rep = el('button','btn ghost','Play again'); rep.type = 'button'; rep.onclick = runPledge;
+  var sh = el('button','btn ghost','Share on WhatsApp'); sh.type = 'button'; sh.onclick = function(){ updLink(); window.open('https://wa.me/?text=' + encodeURIComponent('Hello! Remember, you and I are voting Irene Kavhura for Vice-Chairperson, Policy and Advocacy: ' + lkOut.value), '_blank'); };
+  var go = el('a','btn ghost','Start your journey'); go.href = '#journey'; go.setAttribute('data-v','journey');
+  if (window.speechSynthesis) act.appendChild(hear); act.appendChild(rep); act.appendChild(sh); act.appendChild(go); plStage.appendChild(act);
+  clearTimeout(plT); plT = setTimeout(function(){ confetti(110); }, (d - .6) * 1000);
+}
+$('pl-go').onclick = runPledge; plName.addEventListener('keydown', function(e){ if (e.key === 'Enter'){ e.preventDefault(); runPledge(); } });
+var SR = window.SpeechRecognition || window.webkitSpeechRecognition, rec = null;
+if (SR){ $('pl-mic').hidden = false; $('pl-mic').onclick = function(){
+  var mic = $('pl-mic'); if (mic.classList.contains('on')){ try { rec.stop(); } catch(x){} return; }
+  try { rec = new SR(); rec.lang = 'en-US'; rec.interimResults = false; rec.maxAlternatives = 1;
+    rec.onstart = function(){ mic.classList.add('on'); plHint.textContent = 'Listening. Say your name.'; };
+    rec.onresult = function(e){ var t = e.results[0][0].transcript.replace(/^(my name is|i am|i'm|it's|this is)\s+/i,''); plName.value = cleanName(t); runPledge(); };
+    rec.onerror = function(){ plHint.textContent = 'I could not hear that. Please type your name instead.'; };
+    rec.onend = function(){ mic.classList.remove('on'); if (plHint.textContent === 'Listening. Say your name.') plHint.textContent = ''; };
+    rec.start(); } catch(x){ plHint.textContent = 'The microphone is not available. Please type your name.'; } }; }
 function checkBadges(){
   BADGES.forEach(function(b){ if (!S.badges[b.k] && b.t()){ S.badges[b.k] = true; toast('Milestone: ' + b.n); } });
-  paintBadges(); progress(); var n = nStamps(); var nb = $('nb-j'); nb.hidden = !n; nb.textContent = n + '/5';
+  paintBadges(); progress(); var n = nStamps(); var nb = $('nb-j'); nb.hidden = !n; nb.textContent = n + '/5'; celeCheck();
 }
 function progress(){
   var done = nStamps() + nChecks() + (S.seatOpened ? 1 : 0) + Math.min(S.seen.length, 5), pct = Math.round(done / 15 * 100);
@@ -1032,7 +1165,7 @@ $('wm-save').onclick = function(){
   var t = $('wm-t').value.trim(); if (!t){ $('wm-st').textContent = 'Write a sentence first.'; return; }
   S.wall = {c: wmC, t: t, ok: $('wm-ok').checked}; $('wm').classList.remove('open'); renderTiles(); updateSummary(); toast('Your voice is saved. Send it from Say hello.');
 };
-addEventListener('keydown', function(e){ if (e.key === 'Escape'){ if (vm.classList.contains('open')) vClose(); if ($('lb').classList.contains('open')) lbClose(); $('wm').classList.remove('open'); $('nav').classList.remove('open'); closeMore(); } });
+addEventListener('keydown', function(e){ if (e.key === 'Escape'){ if (vm.classList.contains('open')) vClose(); if ($('lb').classList.contains('open')) lbClose(); $('wm').classList.remove('open'); $('nav').classList.remove('open'); closeMore(); closeCele(); } });
 
 /* ----- summary + payload ----- */
 function seatList(){ return Object.keys(S.seat).filter(function(k){ return S.seat[k]; }).concat(S.seatOwn.trim() ? [S.seatOwn.trim()] : []); }
@@ -1088,7 +1221,8 @@ function discoveries(){
    {done:S.seen.length >= 3, h:'Secret: the map is alive.', p:'Tap three glowing countries and watch the golden line travel from Namibia to each one.', go:'home'},
    {done:S.holdSeen, h:'A promise with dates.', p:'60 days to a role charter. A Follow-Through Review at month nine. Hold me to it.', go:'manifesto', tab:'hold'},
    {done:S.capSeen || capVals().some(Boolean), h:'Write a letter to December 2028.', p:'Seal a short letter about what should have changed. If I am elected, I will come back to it.', go:'voice', tab:'cap'},
-   {done:S.sent, h:'Last thing: say hello.', p:'Send your voice straight to me. I read every message.', go:'contact'}
+   {done:S.pledged, h:'Say hello to Irene.', p:'Type your name, or say it out loud, and watch the pledge come alive.', go:'home', pledge:true},
+   {done:S.sent, h:'Last thing: send me a message.', p:'Send your voice straight to me. I read every message.', go:'contact'}
   ];
 }
 var curGo = null;
@@ -1097,14 +1231,14 @@ function fillMore(){
   var md = $('mdots'); md.innerHTML = ''; D.forEach(function(d){ md.appendChild(el('i', d.done ? 'on' : '')); });
   if (!next) next = {h:'You have seen it all.', p:'Thank you for exploring. If this felt worth your time, please remember Irene Kavhura for Vice-Chairperson, Policy and Advocacy.', go:'contact'};
   $('more-h').textContent = next.h; $('more-p').textContent = next.go === 'journey' ? '0 of 5 stamps. It takes about two minutes, and each stamp tells me what matters where you live.'.replace('0 of 5', nStamps() + ' of 5') : next.p;
-  curGo = next; var a = $('more-go'); a.setAttribute('href', '#' + next.go); a.setAttribute('data-v', next.go); a.textContent = next.go === 'contact' && nd === 6 ? 'Say hello' : 'Take me there';
+  curGo = next; var a = $('more-go'); a.setAttribute('href', '#' + next.go); a.setAttribute('data-v', next.go); a.textContent = next.go === 'contact' && nd === D.length - 1 ? 'Say hello' : 'Take me there';
 }
 function showStick(){ var s = $('more'); if (!s.hidden || Date.now() < moreSnooze) return; s.hidden = false; s.classList.add('in'); }
 function openMore(){ fillMore(); $('morecard').hidden = false; moreShown = true; }
 function closeMore(){ if (!$('morecard').hidden){ $('morecard').hidden = true; $('more').hidden = true; moreSnooze = Date.now() + 70000; setTimeout(showStick, 71000); } }
 $('more').onclick = function(){ if ($('morecard').hidden) openMore(); else $('morecard').hidden = true; };
 $('morex').onclick = closeMore;
-$('more-go').addEventListener('click', function(){ var g = curGo; $('morecard').hidden = true; if (g && g.tab){ setTimeout(function(){ var b = document.querySelector((g.go === 'manifesto' ? '#mseg' : '#vseg') + ' [data-' + (g.go === 'manifesto' ? 'm' : 'p') + '=' + g.tab + ']'); if (b) b.click(); }, 60); } if (g && g.go === 'home'){ setTimeout(function(){ $('mapcard').scrollIntoView({behavior:'smooth'}); }, 120); } });
+$('more-go').addEventListener('click', function(){ var g = curGo; $('morecard').hidden = true; if (g && g.tab){ setTimeout(function(){ var b = document.querySelector((g.go === 'manifesto' ? '#mseg' : '#vseg') + ' [data-' + (g.go === 'manifesto' ? 'm' : 'p') + '=' + g.tab + ']'); if (b) b.click(); }, 60); } if (g && g.go === 'home'){ setTimeout(function(){ (g.pledge ? $('pledge') : $('mapcard')).scrollIntoView({behavior:'smooth'}); }, 120); } });
 var nViews = 0;
 function scheduleMore(){ nViews++; if (nViews >= 3) setTimeout(showStick, 1500); }
 setTimeout(showStick, 20000);
