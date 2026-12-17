@@ -851,6 +851,7 @@ var CD = [
 ['Australia','Pacific',-25,134,"G'day",''],['Fiji','Pacific',-17.7,178,'Bula','S'],['Kiribati','Pacific',1.4,173,'Mauri','S'],['Nauru','Pacific',-0.5,166.9,'Ekamawir omo','S'],['New Zealand','Pacific',-41,174,'Kia ora',''],
 ['Papua New Guinea','Pacific',-6.3,143.9,'Halo','S'],['Samoa','Pacific',-13.8,-172.1,'Talofa','S'],['Solomon Islands','Pacific',-9.6,160.2,'Halo','S'],['Tonga','Pacific',-21.2,-175.2,'M\u0101l\u014d e lelei','S'],['Tuvalu','Pacific',-8.5,179.2,'Talofa','S'],['Vanuatu','Pacific',-15.4,166.9,'Halo','S']
 ];
+CD.forEach(function(c){ c[4] = 'Welcome'; });
 var RCOUNT = {}; CD.forEach(function(c){ RCOUNT[c[1]] = (RCOUNT[c[1]]||0) + 1; });
 var BYNAME = {}; CD.forEach(function(c,i){ BYNAME[c[0]] = i; });
 var S = { country:'', ans:{}, stamps:{}, seat:{}, seatOwn:'', wall:null, seen:[] };
