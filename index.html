@@ -461,6 +461,106 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
 @media (max-width:900px){.pledge{grid-template-columns:1fr;padding:22px}}
 @media (prefers-reduced-motion:reduce){.pl-stage .w,.pl-act{animation:none;opacity:1}.cele .cc,.cstar{animation:none}}
 .pl-stage .w{margin:0 .15em}
+
+/* v7 voices */
+.vmapcard{margin-top:6px;background:linear-gradient(180deg,#0a1840,#0b1f55);border-radius:22px;padding:26px;color:#fff;border:1px solid #1b3374;box-shadow:var(--sh)}
+.vm-head h3{color:#fff;font-size:clamp(22px,2.6vw,28px);margin:4px 0 14px}
+.rsel{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:thin}
+.rbtn{flex:none;display:flex;align-items:center;gap:10px;text-align:left;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.05);color:#dbe6f7;border-radius:14px;padding:9px 16px 9px 10px;cursor:pointer;transition:all .25s;min-width:150px}
+.rbtn .ri{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.08);color:var(--rc);transition:all .25s}
+.rbtn b{display:block;font-size:13.5px;font-weight:600;line-height:1.2;color:#fff}.rbtn small{font-size:11.5px;color:#a9bcdd}
+.rbtn:hover{background:rgba(255,255,255,.1)}
+.rbtn.on{border-color:var(--rc);background:rgba(255,255,255,.12);box-shadow:0 0 0 1px var(--rc),0 0 22px color-mix(in srgb,var(--rc) 45%,transparent);transform:translateY(-2px)}
+.rbtn.on .ri{background:var(--rc);color:#0a1840;animation:rpop .5s cubic-bezier(.2,1.6,.4,1)}
+@keyframes rpop{0%{transform:scale(.6) rotate(-20deg)}100%{transform:none}}
+.vmwrap{position:relative}
+.spot{position:absolute;right:12px;top:12px;bottom:12px;width:min(340px,44%);background:rgba(8,18,50,.95);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:20px 20px 18px;overflow:auto;transform:translateX(115%);opacity:0;pointer-events:none;transition:transform .45s cubic-bezier(.2,.9,.3,1),opacity .3s;backdrop-filter:blur(8px)}
+.spot.on{transform:none;opacity:1;pointer-events:auto}
+.spot .sx{position:absolute;right:10px;top:4px;border:0;background:none;color:#bcd0ee;font-size:26px;cursor:pointer}
+.spot .sk{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.spot h3{color:#fff;font-size:30px;text-transform:uppercase;letter-spacing:.03em;margin:4px 0 2px}
+.spot .sr{font-size:13px;color:#9fb4d8;margin-bottom:12px}
+.spot .sq{font:600 17px/1.3 Newsreader,serif;color:#fff;margin-bottom:10px}
+.spot .sn{font-size:13.5px;color:#c3d3ee;margin-bottom:10px}
+.spot .btn{margin-top:8px}
+.spot .qc{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);margin-bottom:10px}.spot .qc blockquote{color:#fff;font-size:15px}.spot .qc figcaption,.spot .qc .qk{color:#bcd0ee}
+.rchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;min-height:30px}
+.rchips .chip{background:rgba(255,255,255,.07);color:#dbe6f7;border-color:rgba(255,255,255,.22);font-size:13px;padding:5px 12px}
+.rchips .chip.on{background:var(--gold);color:var(--deep);border-color:var(--gold)}
+.rchips .chip.hv{box-shadow:0 0 0 2px rgba(247,193,0,.55)}
+.rhint{font-size:13px;color:#9fb4d8}
+.wgrid{margin-top:20px;align-items:start}
+.writer .wp-sent{font:italic 500 20px/1.4 Newsreader,serif;color:var(--navy);margin:6px 0 16px;border-left:3px solid var(--gold);padding-left:14px}
+.wp-c{color:var(--blue);font-style:normal;font-weight:600;border-bottom:2px solid rgba(2,113,184,.3)}
+textarea.big{min-height:170px;font-size:16.5px;line-height:1.6;background:#fffefa;border-color:#d9d2b8;padding:16px}
+.cnt{font-size:12px;color:var(--mut);text-align:right;margin:4px 0 8px}
+.themes{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line);animation:cardin .5s}
+.themes h4{font:600 20px Newsreader,serif}.tl2{color:var(--navy);font:italic 500 16px Newsreader,serif;margin:2px 0 10px}.tn{font-size:12.5px;color:var(--mut);margin-top:10px}
+.tag.mute{background:#f0f3f8;color:#6a7690}
+.conv h3{font-size:20px;margin:4px 0 14px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:#f3f7fd;border:1px solid var(--line);border-radius:12px;padding:12px 14px}.stat b{display:block;font:600 30px Newsreader,serif;color:var(--navy);line-height:1}.stat span{font-size:12.5px;color:var(--mut)}
+.qsec{margin-top:26px}.qsec h3{font-size:24px;margin:4px 0 14px}
+.qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.qempty{grid-column:1/-1;color:var(--mut);background:#fff;border:1px dashed #c5d1e6;border-radius:14px;padding:22px;font-size:14.5px}
+.qc{margin:0;background:#fff;border:1px solid var(--line);border-top:4px solid var(--rc,#0271b8);border-radius:14px;padding:18px 18px 16px;box-shadow:var(--sh)}
+.qc .qk{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--rc,#0271b8)}
+.qc blockquote{font:italic 500 18px/1.4 Newsreader,serif;color:var(--ink);margin:8px 0 10px}
+.qc figcaption{font-size:12.5px;color:var(--mut);font-weight:600}
+/* letter / envelope */
+.envcard{background:radial-gradient(600px 300px at 50% 0,rgba(247,193,0,.16),transparent 70%),linear-gradient(180deg,#0a1840,#12296b);color:#fff;border-radius:22px;padding:32px 24px 28px;text-align:center;border:1px solid #1b3374;box-shadow:var(--sh);overflow:hidden}
+.envcard h3{color:#fff;font-size:clamp(26px,3.4vw,36px);margin:6px 0 4px}.envcard .el{color:#c3d3ee;max-width:560px;margin:0 auto 18px}
+.env{position:relative;width:min(340px,100%);height:215px;margin:6px auto 0;perspective:900px;cursor:pointer}
+.env .eb{position:absolute;inset:0;background:#e6d49c;border-radius:8px;box-shadow:0 20px 44px rgba(0,0,0,.4)}
+.env .ep{position:absolute;left:14px;right:14px;top:12px;bottom:12px;background:#fffdf5;border-radius:4px;transition:transform .8s .25s;z-index:1}
+.env .ef{position:absolute;inset:0;background:linear-gradient(160deg,#f3e5b8,#e9d8a2);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);border-radius:8px;z-index:2}
+.env .fl{position:absolute;left:0;right:0;top:0;height:56%;background:linear-gradient(180deg,#dcc88c,#e2cf96);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3;border-radius:8px 8px 0 0}
+.env .wx{position:absolute;left:50%;top:56%;width:54px;height:54px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#ee4856,#b3202c);display:grid;place-items:center;font:600 14px Newsreader,serif;box-shadow:0 5px 12px rgba(0,0,0,.35);z-index:4;transition:transform .5s,opacity .4s}
+.env-open{position:absolute;left:50%;bottom:-54px;transform:translateX(-50%);border:1px solid rgba(247,193,0,.7);background:transparent;color:#ffe9a0;border-radius:999px;padding:8px 18px;font-weight:600;font-size:14px;cursor:pointer;white-space:nowrap;animation:glowp 2s infinite}
+.st-closed .env{animation:wig2 4s ease-in-out infinite}
+@keyframes wig2{50%{transform:rotate(-1.5deg) translateY(-3px)}}
+.envcard:not(.st-closed) .env-open{display:none}
+.st-open .fl,.st-write .fl{transform:rotateX(180deg);z-index:0}.st-open .wx,.st-write .wx{opacity:0;transform:translate(-50%,-90%) scale(.6)}
+.st-open .ep,.st-write .ep{transform:translateY(-38px)}
+.st-sealed .wx{opacity:1}
+.st-closed .env{margin-bottom:56px}
+.paperbox{display:none;max-width:560px;margin:-28px auto 0;position:relative;z-index:6}
+.st-write .paperbox{display:block;animation:pull .8s cubic-bezier(.2,.9,.3,1);transform-origin:top}
+@keyframes pull{from{transform:translateY(-70px) scaleY(.1);opacity:0}}
+.paper{background:#fffdf5;color:var(--ink);border-radius:6px;padding:22px 22px 20px;text-align:left;box-shadow:0 20px 50px rgba(0,0,0,.35);background-image:repeating-linear-gradient(transparent 0 31px,rgba(2,113,184,.09) 31px 32px)}
+.dear{font:italic 500 24px Newsreader,serif;color:var(--navy);margin-bottom:6px}
+.paper textarea{min-height:170px;border:0;background:transparent;font:italic 500 18px/32px Newsreader,serif;padding:0;resize:vertical}
+.paper textarea:focus{outline:none}
+.paper .cnt{margin-top:0}
+.capsule{display:none;max-width:560px;margin:22px auto 0;text-align:left;gap:16px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:18px}
+.st-sealed .capsule{display:flex;animation:cardin .6s}
+.st-sealed .env{animation:fly 1.2s ease forwards}
+@keyframes fly{to{transform:translateY(-6px) scale(.72);opacity:.9}}
+.st-sealed .env-open,.st-sealed .paperbox{display:none}
+.cap-tube{flex:none;width:44px;height:92px;border-radius:22px;border:2px solid #bcd0ee;position:relative;overflow:hidden;background:rgba(255,255,255,.06)}
+.cap-tube i{position:absolute;left:4px;right:4px;bottom:4px;height:38%;border-radius:18px;background:linear-gradient(180deg,#f7c100,#f08a1c);box-shadow:0 0 20px rgba(247,193,0,.8);animation:glowp 2s infinite}
+.capsule b{font:600 18px Newsreader,serif;color:#fff}.capsule p{color:#c3d3ee;font-size:14px;margin:4px 0 10px}
+/* keep exploring + reminder */
+.keepx{position:fixed;left:20px;bottom:20px;z-index:44;width:min(330px,calc(100vw - 40px));background:#fff;color:var(--ink);border-radius:18px;padding:20px;box-shadow:0 22px 50px rgba(13,27,61,.3);border:1px solid var(--line);border-left:6px solid var(--gold);animation:cardin .5s cubic-bezier(.2,1.2,.4,1)}
+.keepx[hidden]{display:none}
+.keepx .mk{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:700}
+.keepx p{font:600 19px/1.3 Newsreader,serif;margin:6px 0 4px}.keepx .kxs{font:400 14px/1.5 Inter,sans-serif;color:var(--mut);margin-bottom:12px}
+.keepx .kx-x{position:absolute;right:12px;top:4px;border:0;background:none;font-size:24px;color:var(--mut);cursor:pointer}
+.kx .wm-stick{display:none}
+.remind{position:fixed;left:50%;top:76px;transform:translateX(-50%);z-index:35;max-width:min(640px,calc(100vw - 24px));background:linear-gradient(90deg,#0a1a46,#123889);color:#fff;border-radius:999px;padding:10px 14px 10px 22px;font:500 14px/1.4 Inter,sans-serif;display:flex;align-items:center;gap:10px;box-shadow:0 12px 30px rgba(13,27,61,.35);border:1px solid rgba(247,193,0,.5);animation:rem .6s cubic-bezier(.2,1.2,.4,1)}
+.remind[hidden]{display:none}
+.remind a{color:var(--gold);font-weight:700;white-space:nowrap}
+.remind button{border:0;background:none;color:#bcd0ee;font-size:20px;cursor:pointer}
+@keyframes rem{from{opacity:0;transform:translate(-50%,-14px)}}
+@media (max-width:900px){
+ .spot{position:static;width:auto;transform:none;opacity:1;display:none;margin-top:12px}.spot.on{display:block;animation:cardin .4s}
+ .qgrid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}
+ .vmapcard{padding:18px}
+ .remind{border-radius:16px;top:70px}
+ .keepx{left:12px;right:12px;width:auto;bottom:12px}
+}
+.vmwrap{overflow:hidden;border-radius:14px}
+.st-open .env,.st-write .env{margin-top:130px}@media(max-width:600px){.st-open .env,.st-write .env{margin-top:110px}}
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
@@ -573,8 +673,8 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
   <div class="seatcard" id="seatcard">
     <div class="tbl">
       <svg viewBox="0 0 520 470" role="group" aria-label="A round table with six chairs. The empty chair is Vice-Chairperson, Policy and Advocacy.">
-        <defs><radialGradient id="spot" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f7c100" stop-opacity=".55"/><stop offset="1" stop-color="#f7c100" stop-opacity="0"/></radialGradient><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27409a"/><stop offset="1" stop-color="#16276a"/></linearGradient></defs>
-        <circle class="halo" cx="260" cy="122" r="100" fill="url(#spot)"/>
+        <defs><radialGradient id="spotg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f7c100" stop-opacity=".55"/><stop offset="1" stop-color="#f7c100" stop-opacity="0"/></radialGradient><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27409a"/><stop offset="1" stop-color="#16276a"/></linearGradient></defs>
+        <circle class="halo" cx="260" cy="122" r="100" fill="url(#spotg)"/>
         <ellipse class="tt" cx="260" cy="262" rx="150" ry="88" fill="url(#tg)"/>
         <ellipse cx="260" cy="262" rx="126" ry="68" fill="none" stroke="rgba(255,255,255,.12)" stroke-dasharray="3 7"/>
         <text x="260" y="268" text-anchor="middle" class="tl">THE COUNCIL</text>
@@ -660,29 +760,68 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
 <!-- VOICE -->
 <section class="view" id="v-voice">
   <button class="backb" type="button" data-back><span aria-hidden="true">&larr;</span> <em>Back</em></button>
-  <div class="ph"><div class="eyebrow">Your voice</div><h2>Tell me what matters where you are</h2><p>Two ways to add your voice. Everything you add is collected into one message that you can send to me from the Say hello page.</p></div>
-  <div class="vtop">
-    <div class="seg" id="vseg" role="tablist" style="margin:0"><button class="on" data-p="wall">56 voices</button><button data-p="cap">Letter to 2028</button></div>
-    <div class="sel"><label for="v-sel">Your country</label><select id="v-sel"><option value="">Choose your country</option></select></div>
-  </div>
-  <div id="p-wall" class="card wallcard">
-    <h3>56 voices</h3>
-    <p class="wq">One thing I want the Commonwealth Youth Council to understand about young people in my country is&hellip;</p>
-    <p class="sub">Choose your country and finish the sentence. Words only appear if you agree and I have read them first. An empty space simply means nobody has spoken yet.</p>
-    <div class="reg" id="reg"></div>
-    <div class="tiles" id="tiles"></div>
-  </div>
-  <div id="p-cap" class="letter" hidden>
-    <div class="seal" aria-hidden="true">2028</div>
-    <h3>A letter to 2028</h3><p class="sub">Imagine it is December 2028 and this term is ending. What should have changed? Finish the three sentences. If I am elected, I will come back to what you wrote.</p>
-    <div class="cap3">
-      <div><label for="cap1">By 2028, young people should have&hellip;</label><textarea id="cap1" maxlength="400"></textarea></div>
-      <div><label for="cap2">The CYC should be known for&hellip;</label><textarea id="cap2" maxlength="400"></textarea></div>
-      <div><label for="cap3">Governments should be held accountable for&hellip;</label><textarea id="cap3" maxlength="400"></textarea></div>
+  <div class="ph"><div class="eyebrow">Your voice</div><h2>Every country has a story</h2><p>What should the Commonwealth hear from your country? Add your voice, or seal a letter to 2028. Each one comes straight to me.</p></div>
+  <div class="seg" id="vseg" role="tablist"><button class="on" data-p="wall">56 voices</button><button data-p="cap">Letter to 2028</button></div>
+
+  <div id="p-wall">
+    <div class="vmapcard" id="vmapcard">
+      <div class="vm-head"><div class="eyebrow lt">Explore by region</div><h3>Choose a region and watch the map move</h3></div>
+      <div class="rsel" id="rsel" role="group" aria-label="Regions"></div>
+      <div class="vmwrap">
+        <div class="mapbox"><canvas id="vconst" aria-label="Map of Commonwealth countries by region. Choose a country to open its spotlight."></canvas><div class="tip" id="vtip"></div></div>
+        <aside class="spot" id="spot" aria-live="polite"></aside>
+      </div>
+      <div class="rchips" id="rchips"></div>
     </div>
-    <p class="qq">A Council is remembered not only for the people who led it, but for what changed because they did.</p>
+
+    <div class="grid g12 wgrid">
+      <div class="card writer" id="writer">
+        <div class="eyebrow">Add your voice</div>
+        <h3>Complete this sentence</h3>
+        <p class="wp-sent">One thing I want the Commonwealth Youth Council to understand about young people in <span class="wp-c" id="wp-c">my country</span> is&hellip;</p>
+        <div class="row2">
+          <div><label for="v-sel">Your country</label><select id="v-sel"><option value="">Choose your country</option></select></div>
+          <div><label for="w-name">First name <i>(optional)</i></label><input type="text" id="w-name" autocomplete="given-name" maxlength="40"></div>
+        </div>
+        <textarea id="w-text" class="big" maxlength="500" placeholder="Write your contribution here..." aria-label="Your contribution"></textarea>
+        <div class="cnt" id="w-cnt">0 / 500</div>
+        <label class="check" for="w-ok"><input type="checkbox" id="w-ok"><span>You may show my words on this page with my country, once Irene has read them.</span></label>
+        <button class="btn pri" type="button" id="w-send">Add my voice</button>
+        <div class="status" id="w-st" role="status"></div>
+        <div class="themes" id="w-after" hidden><div id="themes"></div></div>
+      </div>
+      <div class="card conv"><div class="eyebrow">The conversation so far</div><h3>Real figures, no invented numbers</h3><div class="stats" id="stats"></div><p class="note">Voices appear only after Irene has read them and you have given permission.</p></div>
+    </div>
+
+    <div class="qsec"><div class="eyebrow">A voice from the Commonwealth</div><h3 id="qhead">Voices from across the Commonwealth</h3><div class="qgrid" id="qgrid"></div></div>
   </div>
-  <div style="margin-top:18px"><a class="btn pri" href="#contact" data-v="contact">Continue to send</a></div>
+
+  <div id="p-cap" hidden>
+    <div class="envcard st-closed" id="envcard">
+      <div class="eyebrow lt">A letter to the Commonwealth of 2028</div>
+      <h3>Imagine it is December 2028.</h3>
+      <p class="el">What do you hope has changed for young people across the Commonwealth?</p>
+      <div class="env" id="env">
+        <div class="eb"></div><div class="ep"></div><div class="ef"></div><div class="fl"></div><div class="wx" aria-hidden="true">2028</div>
+        <button class="env-open" id="env-open" type="button">Open the envelope</button>
+      </div>
+      <div class="paperbox" id="paperbox">
+        <div class="paper">
+          <div class="dear">Dear 2028,</div>
+          <textarea id="l-text" maxlength="900" placeholder="Write your letter here. What has changed? What should never be forgotten?" aria-label="Your letter"></textarea>
+          <div class="cnt" id="l-cnt">0 / 900</div>
+          <div class="row2"><div><label for="l-sel">Your country</label><select id="l-sel"><option value="">Choose your country</option></select></div><div><label for="l-name">Signed <i>(optional)</i></label><input type="text" id="l-name" maxlength="40"></div></div>
+          <button class="btn gold" type="button" id="l-send">Seal and add to the time capsule</button>
+          <div class="status" id="l-st" role="status"></div>
+        </div>
+      </div>
+      <div class="capsule" id="capsule">
+        <div class="cap-tube" aria-hidden="true"><i></i></div>
+        <div><b>Time capsule · December 2028</b><p>Your letter is sealed and on its way to me. Letters added on this visit: <span id="caps-n">0</span>.</p><button class="btn ghost" type="button" id="l-again">Write another letter</button></div>
+      </div>
+    </div>
+  </div>
+  <div style="margin-top:18px"><a class="btn sec" href="#about" data-v="about">Meet Irene</a> <a class="btn pri" href="#contact" data-v="contact">Say hello</a></div>
 </section>
 
 <!-- CONTACT -->
@@ -731,14 +870,13 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var
 </div>
 <canvas id="confetti" aria-hidden="true"></canvas>
 <div class="cele" id="cele" role="dialog" aria-live="polite" hidden><div class="cc"><button class="cx" id="celex" aria-label="Close">&times;</button><div class="cstar" aria-hidden="true"></div><h3 id="cele-h">Almost there!</h3><p id="cele-p"></p><div class="crib">Irene for Vice-Chairperson,<br><b>Policy and Advocacy</b></div><button class="btn gold" id="cele-ok" type="button">Keep going</button></div></div>
+<aside class="keepx" id="keepx" hidden><button class="kx-x" id="keepx-x" aria-label="Close">&times;</button><div class="mk">Keep exploring</div><p id="keepx-p">You have added your voice. But have you met the candidate?</p><p class="kxs">There is more to discover about Irene, her journey and the office she is contesting.</p><a class="btn gold" id="keepx-go" href="#about" data-v="about">Meet Irene</a></aside>
+<div class="remind" id="remind" role="status" hidden><span id="remind-t"></span> <a id="remind-a" href="#manifesto" data-v="manifesto" hidden></a><button id="remind-x" aria-label="Dismiss">&times;</button></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <div class="vm" id="vm" role="dialog" aria-label="Video" aria-hidden="true"><div class="in"><button class="x" id="vx" aria-label="Close video">&times;</button><video id="vv" controls playsinline preload="none"></video><div class="cap" id="vcap"></div></div></div>
 <div class="vm lb" id="lb" role="dialog" aria-label="Manifesto page"><div class="in"><button class="x" id="lbx" aria-label="Close">&times;</button><img id="lbi" alt="Manifesto page"></div></div>
-<div class="modal" id="wm" role="dialog" aria-label="Add your voice"><div class="mbox"><h3 id="wm-h">Country</h3><p id="wm-p"></p>
-  <textarea id="wm-t" maxlength="400" placeholder="Finish the sentence in your own words"></textarea>
-  <label class="check" for="wm-ok" style="margin-top:12px"><input type="checkbox" id="wm-ok"><span>You may show my words on the wall with my country, once Irene has read them.</span></label>
-  <div class="btns"><button class="btn pri" id="wm-save" type="button">Save my voice</button><button class="btn sec" id="wm-x" type="button">Cancel</button></div><div class="hint" id="wm-st"></div></div></div>
+</div>
 
 <script>
 var CD = [
@@ -767,8 +905,9 @@ var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)')
 var RCOUNT = {}; CD.forEach(function(c){ RCOUNT[c[1]] = (RCOUNT[c[1]]||0) + 1; });
 var BYNAME = {}; CD.forEach(function(c,i){ BYNAME[c[0]] = i; });
 var RCOL = {'Africa':'#f89c2f','Asia':'#09aee4','Caribbean and Americas':'#ee4856','Europe':'#9a86f5','Pacific':'#00d0c0'};
-var S = { country:'', ans:{}, stamps:{}, seat:{}, seatOwn:'', wall:null, region:'', seen:[], opened:false, seatOpened:false, checks:{}, filter:'', badges:{}, holdSeen:false, pledged:false, capSeen:false, sent:false };
+var S = { country:'', ans:{}, stamps:{}, seat:{}, seatOwn:'', wall:null, region:'', seen:[], opened:false, seatOpened:false, checks:{}, filter:'', badges:{}, holdSeen:false, pledged:false, vreg:'', spot:'', voiceSent:false, letterSent:false, capSeen:false, sent:false };
 var visited = {};
+var VO = {voices:[], byCountry:{}, contributions:null, letters:null};
 
 /* ----- toast ----- */
 var tt;
@@ -793,8 +932,10 @@ function show(v){
   $('nav').classList.remove('open'); $('menu').setAttribute('aria-expanded','false');
   window.scrollTo(0, 0); visited[v] = true;
   if (v === 'contact') updateSummary();
-  if (v === 'home' && cv) layout();
-  if (v === 'voice' && S.country) renderTiles();
+  if (v === 'home') homeMap.layout();
+  if (v === 'voice'){ voiceMap.layout(); voiceSync(); }
+  if (v !== 'voice') closeKeep();
+  maybeRemind();
   scheduleMore();
 }
 document.querySelectorAll('[data-back]').forEach(function(b){ b.onclick = function(){ var p = stack.pop() || 'home'; if (p === curV) p = 'home'; backing = true; if (location.hash === '#' + p) route(); else location.hash = '#' + p; }; });
@@ -832,77 +973,108 @@ function setCountry(name){
   w.appendChild(el('p','wbig','Welcome, ' + name + '.')); w.appendChild(el('p','', lens(c)));
   w.appendChild(el('span','tag', name + ' is one of ' + RCOUNT[c[1]] + ' Commonwealth members in ' + c[1]));
   var b = el('a','btn gold','Stamp your passport for ' + name); b.href = '#journey'; b.setAttribute('data-v','journey'); w.appendChild(el('br')); w.appendChild(b);
-  S.region = c[1]; arcT = 0; $('holder').textContent = name;
-  renderStep(); renderTiles(); updateSummary(); updLink(); drawConst(); checkBadges();
+  S.region = c[1]; homeMap.arcT = 0; $('holder').textContent = name;
+  renderStep(); voiceSync(); updateSummary(); updLink(); checkBadges();
 }
 sels.forEach(function(s){ s.addEventListener('change', function(){ if (s.value && BYNAME[s.value] !== undefined) setCountry(s.value); }); });
 
-/* ----- glowing map ----- */
-var cv = $('const'), cx = cv.getContext('2d'), tip = $('tip'), PT = [], EDG = [], PUL = [], arcT = 1, hov = -1, CW = 0, CHT = 0, DPR = Math.min(2, window.devicePixelRatio || 1), tw = 0, cvLive = true;
-function layout(){
-  var w = cv.parentNode.clientWidth; if (!w) return; CW = w; CHT = Math.round(w < 600 ? w * 1.05 : w / 2.25);
-  cv.width = w * DPR; cv.height = CHT * DPR; cv.style.height = CHT + 'px'; cx.setTransform(DPR,0,0,DPR,0,0);
-  PT = CD.map(function(c){ var L = c[3] < -160 ? c[3] + 360 : c[3]; return {x: 36 + (L + 160) / 360 * (w - 72), y: 30 + (78 - c[2]) / 136 * (CHT - 70)}; });
-  var minD = w < 600 ? 20 : 18;
-  for (var it = 0; it < 120; it++) for (var a = 0; a < PT.length; a++) for (var b = a + 1; b < PT.length; b++){
-    var dx = PT[b].x - PT[a].x, dy = PT[b].y - PT[a].y, d = Math.sqrt(dx*dx + dy*dy) || .01;
-    if (d < minD){ var m = (minD - d) / 2, ux = dx / d, uy = dy / d; PT[a].x -= ux*m; PT[a].y -= uy*m; PT[b].x += ux*m; PT[b].y += uy*m; }
-  }
-  PT.forEach(function(p){ p.x = Math.max(16, Math.min(w - 16, p.x)); p.y = Math.max(22, Math.min(CHT - 22, p.y)); });
-  EDG = []; var seenE = {};
-  PT.forEach(function(p,i){
-    var ds = PT.map(function(q,j){ return {j:j, d:Math.hypot(p.x-q.x,p.y-q.y)}; }).filter(function(o){ return o.j !== i; }).sort(function(x,y){ return x.d - y.d; }).slice(0,2);
-    ds.forEach(function(o){ var k = Math.min(i,o.j) + '-' + Math.max(i,o.j); if (!seenE[k]){ seenE[k] = 1; EDG.push([i,o.j]); } });
-  });
-  PUL = []; for (var n = 0; n < 7; n++) PUL.push({e: Math.floor(Math.random() * EDG.length), t: Math.random(), s: .004 + Math.random() * .004});
-  drawConst();
-}
-function drawConst(){
-  if (!CW) return;
-  cx.clearRect(0,0,CW,CHT);
-  cx.strokeStyle = 'rgba(255,255,255,.04)'; cx.lineWidth = 1;
-  for (var gx = 1; gx < 10; gx++){ cx.beginPath(); cx.moveTo(gx*CW/10,0); cx.lineTo(gx*CW/10,CHT); cx.stroke(); }
-  for (var gy = 1; gy < 5; gy++){ cx.beginPath(); cx.moveTo(0,gy*CHT/5); cx.lineTo(CW,gy*CHT/5); cx.stroke(); }
-  /* web of links */
-  cx.lineWidth = 1; EDG.forEach(function(e){ var a = PT[e[0]], b = PT[e[1]]; var dim = S.filter && CD[e[0]][1] !== S.filter && CD[e[1]][1] !== S.filter; cx.strokeStyle = 'rgba(143,211,244,' + (dim ? .03 : .13) + ')'; cx.beginPath(); cx.moveTo(a.x,a.y); cx.lineTo(b.x,b.y); cx.stroke(); });
-  if (!reduce) PUL.forEach(function(p){ var e = EDG[p.e]; if (!e) return; var a = PT[e[0]], b = PT[e[1]], x = a.x + (b.x - a.x) * p.t, y = a.y + (b.y - a.y) * p.t; var g = cx.createRadialGradient(x,y,0,x,y,9); g.addColorStop(0,'rgba(255,233,160,.95)'); g.addColorStop(1,'rgba(255,233,160,0)'); cx.fillStyle = g; cx.beginPath(); cx.arc(x,y,9,0,6.283); cx.fill(); });
-  var home = PT[BYNAME['Namibia']], sel = S.country ? PT[BYNAME[S.country]] : null;
-  cx.strokeStyle = 'rgba(247,193,0,.3)'; cx.lineWidth = 1.2; cx.beginPath();
-  var chain = ['Namibia'].concat(S.seen); for (var k = 0; k < chain.length; k++){ var pp = PT[BYNAME[chain[k]]]; if (k === 0) cx.moveTo(pp.x,pp.y); else cx.lineTo(pp.x,pp.y); } cx.stroke();
-  if (sel && sel !== home){
-    var mx = (home.x + sel.x) / 2, my = Math.min(home.y, sel.y) - Math.abs(home.x - sel.x) * .25 - 20;
-    cx.strokeStyle = 'rgba(247,193,0,.95)'; cx.lineWidth = 2.4; cx.shadowColor = 'rgba(247,193,0,.9)'; cx.shadowBlur = 10; cx.beginPath();
-    for (var s = 0; s <= 60 * arcT; s++){ var t = s / 60, x = (1-t)*(1-t)*home.x + 2*(1-t)*t*mx + t*t*sel.x, y = (1-t)*(1-t)*home.y + 2*(1-t)*t*my + t*t*sel.y; if (s === 0) cx.moveTo(x,y); else cx.lineTo(x,y); } cx.stroke(); cx.shadowBlur = 0;
-  }
-  PT.forEach(function(p, i){
-    var name = CD[i][0], isHome = name === 'Namibia', isSel = name === S.country, seen = S.seen.indexOf(name) >= 0;
-    var dim = S.filter && CD[i][1] !== S.filter;
-    var tws = reduce ? .5 : Math.sin(tw / 18 + i * 1.7) * .5 + .5, r = isHome || isSel ? 7 : i === hov ? 6 : 3.4 + tws * .9;
-    var hex = isHome || isSel || seen ? '#f7c100' : RCOL[CD[i][1]], rgb = hex2rgb(hex), al = dim ? .25 : 1;
-    var g = cx.createRadialGradient(p.x,p.y,0,p.x,p.y,r * 4.8);
-    g.addColorStop(0,'rgba(' + rgb + ',' + ((isSel || isHome ? .85 : .5 + tws * .25) * al) + ')'); g.addColorStop(1,'rgba(' + rgb + ',0)');
-    cx.fillStyle = g; cx.beginPath(); cx.arc(p.x,p.y,r * 4.8,0,6.283); cx.fill();
-    cx.fillStyle = 'rgba(255,255,255,' + (dim ? .35 : 1) + ')'; cx.beginPath(); cx.arc(p.x,p.y,r * .55,0,6.283); cx.fill();
-    cx.strokeStyle = 'rgba(' + rgb + ',' + al + ')'; cx.lineWidth = 1.6; cx.beginPath(); cx.arc(p.x,p.y,r,0,6.283); cx.stroke();
-  });
-  cx.font = '600 13px Inter, sans-serif'; cx.textAlign = 'center';
-  [[home,'IRENE \u00b7 NAMIBIA'],[sel && sel !== home ? sel : null, S.country.toUpperCase()]].forEach(function(l){ if (l[0]){ cx.fillStyle = '#ffe9a0'; cx.fillText(l[1], l[0].x, l[0].y - 16); } });
-}
+/* ----- glowing maps (home + voices) ----- */
+var maps = [];
 function hex2rgb(h){ return parseInt(h.slice(1,3),16) + ',' + parseInt(h.slice(3,5),16) + ',' + parseInt(h.slice(5,7),16); }
-function nearest(ev){
-  var r = cv.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top, best = -1, bd = 1e9;
-  PT.forEach(function(p,i){ var d = Math.hypot(p.x - x, p.y - y); if (d < bd){ bd = d; best = i; } });
-  return bd < 26 ? best : -1;
+function makeMap(cv, tip, o){
+  var cx = cv.getContext('2d'), PT = [], EDG = [], PUL = [], W = 0, H = 0, hov = -1, live = true, tw = 0, DPR = Math.min(2, window.devicePixelRatio || 1);
+  var V = {x:0,y:0,k:1}, TG = {x:0,y:0,k:1}, m = {arcT:1, ready:false};
+  function T(p){ return {x:(p.x - V.x) * V.k + W / 2, y:(p.y - V.y) * V.k + H / 2}; }
+  m.layout = function(){
+    var w = cv.parentNode.clientWidth; if (!w) return; W = w; H = Math.round(w < 600 ? w * 1.05 : w / (o.ratio || 2.25));
+    cv.width = w * DPR; cv.height = H * DPR; cv.style.height = H + 'px'; cx.setTransform(DPR,0,0,DPR,0,0);
+    PT = CD.map(function(c){ var L = c[3] < -160 ? c[3] + 360 : c[3]; return {x: 36 + (L + 160) / 360 * (w - 72), y: 30 + (78 - c[2]) / 136 * (H - 70)}; });
+    var minD = w < 600 ? 20 : 18;
+    for (var it = 0; it < 120; it++) for (var a = 0; a < PT.length; a++) for (var b = a + 1; b < PT.length; b++){
+      var dx = PT[b].x - PT[a].x, dy = PT[b].y - PT[a].y, d = Math.sqrt(dx*dx + dy*dy) || .01;
+      if (d < minD){ var mm = (minD - d) / 2, ux = dx / d, uy = dy / d; PT[a].x -= ux*mm; PT[a].y -= uy*mm; PT[b].x += ux*mm; PT[b].y += uy*mm; }
+    }
+    PT.forEach(function(p){ p.x = Math.max(16, Math.min(w - 16, p.x)); p.y = Math.max(22, Math.min(H - 22, p.y)); });
+    EDG = []; var seenE = {};
+    PT.forEach(function(p,i){
+      var ds = PT.map(function(q,j){ return {j:j, d:Math.hypot(p.x-q.x,p.y-q.y)}; }).filter(function(x){ return x.j !== i; }).sort(function(x,y){ return x.d - y.d; }).slice(0,2);
+      ds.forEach(function(x){ var k = Math.min(i,x.j) + '-' + Math.max(i,x.j); if (!seenE[k]){ seenE[k] = 1; EDG.push([i,x.j]); } });
+    });
+    PUL = []; for (var n = 0; n < 7; n++) PUL.push({e: Math.floor(Math.random() * EDG.length), t: Math.random(), s: .004 + Math.random() * .004});
+    m.ready = true; m.focus(o.region ? o.region() : '', true);
+  };
+  m.focus = function(r, snap){
+    if (!W) return;
+    if (!r){ TG = {x:W/2, y:H/2, k:1}; }
+    else {
+      var xs = [], ys = []; PT.forEach(function(p,i){ if (CD[i][1] === r){ xs.push(p.x); ys.push(p.y); } });
+      var x0 = Math.min.apply(null,xs), x1 = Math.max.apply(null,xs), y0 = Math.min.apply(null,ys), y1 = Math.max.apply(null,ys);
+      var k = Math.max(1, Math.min((W - 130) / Math.max(x1 - x0, 40), (H - 110) / Math.max(y1 - y0, 40), 3.6));
+      TG = {x:(x0 + x1) / 2, y:(y0 + y1) / 2, k:k};
+    }
+    if (snap) V = {x:TG.x, y:TG.y, k:TG.k};
+  };
+  m.pt = function(name){ var p = PT[BYNAME[name]]; return p ? T(p) : null; };
+  m.draw = function(){
+    if (!W || !m.ready) return; tw++;
+    V.x += (TG.x - V.x) * .13; V.y += (TG.y - V.y) * .13; V.k += (TG.k - V.k) * .13;
+    var reg = o.region ? o.region() : '', zoomed = reg && V.k > 1.2;
+    cx.clearRect(0,0,W,H);
+    cx.strokeStyle = 'rgba(255,255,255,.04)'; cx.lineWidth = 1;
+    for (var gx = 1; gx < 10; gx++){ cx.beginPath(); cx.moveTo(gx*W/10,0); cx.lineTo(gx*W/10,H); cx.stroke(); }
+    for (var gy = 1; gy < 5; gy++){ cx.beginPath(); cx.moveTo(0,gy*H/5); cx.lineTo(W,gy*H/5); cx.stroke(); }
+    cx.lineWidth = 1;
+    EDG.forEach(function(e){ var a = T(PT[e[0]]), b = T(PT[e[1]]); var dim = reg && CD[e[0]][1] !== reg && CD[e[1]][1] !== reg; cx.strokeStyle = 'rgba(143,211,244,' + (dim ? .02 : .14) + ')'; cx.beginPath(); cx.moveTo(a.x,a.y); cx.lineTo(b.x,b.y); cx.stroke(); });
+    if (!reduce) PUL.forEach(function(p){ p.t += p.s; if (p.t >= 1){ p.t = 0; p.e = Math.floor(Math.random() * EDG.length); } var e = EDG[p.e]; if (!e) return; var a = T(PT[e[0]]), b = T(PT[e[1]]), x = a.x + (b.x - a.x) * p.t, y = a.y + (b.y - a.y) * p.t; var g = cx.createRadialGradient(x,y,0,x,y,9); g.addColorStop(0,'rgba(255,233,160,.9)'); g.addColorStop(1,'rgba(255,233,160,0)'); cx.fillStyle = g; cx.beginPath(); cx.arc(x,y,9,0,6.283); cx.fill(); });
+    if (o.home){
+      var home = T(PT[BYNAME['Namibia']]), sel = S.country ? T(PT[BYNAME[S.country]]) : null;
+      cx.strokeStyle = 'rgba(247,193,0,.3)'; cx.lineWidth = 1.2; cx.beginPath();
+      var chain = ['Namibia'].concat(S.seen); for (var k = 0; k < chain.length; k++){ var pp = T(PT[BYNAME[chain[k]]]); if (k === 0) cx.moveTo(pp.x,pp.y); else cx.lineTo(pp.x,pp.y); } cx.stroke();
+      if (m.arcT < 1) m.arcT = Math.min(1, m.arcT + .035);
+      if (sel && S.country !== 'Namibia'){
+        var mx = (home.x + sel.x) / 2, my = Math.min(home.y, sel.y) - Math.abs(home.x - sel.x) * .25 - 20;
+        cx.strokeStyle = 'rgba(247,193,0,.95)'; cx.lineWidth = 2.4; cx.shadowColor = 'rgba(247,193,0,.9)'; cx.shadowBlur = 10; cx.beginPath();
+        for (var s = 0; s <= 60 * m.arcT; s++){ var t = s / 60, x = (1-t)*(1-t)*home.x + 2*(1-t)*t*mx + t*t*sel.x, y = (1-t)*(1-t)*home.y + 2*(1-t)*t*my + t*t*sel.y; if (s === 0) cx.moveTo(x,y); else cx.lineTo(x,y); } cx.stroke(); cx.shadowBlur = 0;
+      }
+    }
+    var grow = zoomed ? Math.min(1.9, 1 + (V.k - 1) * .4) : 1;
+    PT.forEach(function(p0, i){
+      var p = T(p0), name = CD[i][0], inReg = !reg || CD[i][1] === reg, al = inReg ? 1 : .12;
+      var isHome = o.home && name === 'Namibia', isSel = o.home ? name === S.country : name === S.spot, seen = o.home && S.seen.indexOf(name) >= 0, voice = o.hasVoice && o.hasVoice(name);
+      var tws = reduce ? .5 : Math.sin(tw / 18 + i * 1.7) * .5 + .5, r = (isHome || isSel ? 7 : i === hov ? 6 : 3.4 + tws * .9) * grow;
+      var gold = isHome || isSel || seen || voice, rgb = hex2rgb(gold ? '#f7c100' : RCOL[CD[i][1]]);
+      var g = cx.createRadialGradient(p.x,p.y,0,p.x,p.y,r * 4.8);
+      g.addColorStop(0,'rgba(' + rgb + ',' + ((isSel || isHome ? .85 : .5 + tws * .25) * al) + ')'); g.addColorStop(1,'rgba(' + rgb + ',0)');
+      cx.fillStyle = g; cx.beginPath(); cx.arc(p.x,p.y,r * 4.8,0,6.283); cx.fill();
+      cx.fillStyle = 'rgba(255,255,255,' + (inReg ? 1 : .3) + ')'; cx.beginPath(); cx.arc(p.x,p.y,r * .55,0,6.283); cx.fill();
+      cx.strokeStyle = 'rgba(' + rgb + ',' + al + ')'; cx.lineWidth = voice ? 2.6 : 1.6; cx.beginPath(); cx.arc(p.x,p.y,r,0,6.283); cx.stroke();
+      if (voice && inReg){ cx.strokeStyle = 'rgba(247,193,0,' + (.5 - tws * .35) + ')'; cx.lineWidth = 1.5; cx.beginPath(); cx.arc(p.x,p.y,r + 4 + tws * 4,0,6.283); cx.stroke(); }
+      if (o.home ? (isHome || (isSel && name !== 'Namibia')) : (isSel || i === hov || (zoomed && inReg))){
+        cx.font = (o.home ? '600 13px' : '600 11.5px') + ' Inter, sans-serif'; cx.textAlign = 'center';
+        cx.fillStyle = isSel || isHome ? '#ffe9a0' : 'rgba(255,255,255,.82)';
+        cx.fillText(o.home ? (isHome ? 'IRENE \u00b7 NAMIBIA' : name.toUpperCase()) : name, p.x, p.y + (o.home ? -16 : r + 15));
+      }
+    });
+  };
+  function nearest(ev){
+    var r = cv.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top, best = -1, bd = 1e9, reg = o.region ? o.region() : '';
+    PT.forEach(function(p0,i){ if (reg && CD[i][1] !== reg) return; var p = T(p0), d = Math.hypot(p.x - x, p.y - y); if (d < bd){ bd = d; best = i; } });
+    return bd < 26 ? best : -1;
+  }
+  cv.addEventListener('pointermove', function(e){ if (e.pointerType === 'touch') return; var i = nearest(e); hov = i;
+    if (i >= 0){ var p = T(PT[i]); tip.textContent = CD[i][0]; tip.style.left = p.x + 'px'; tip.style.top = p.y + 'px'; tip.classList.add('on'); } else tip.classList.remove('on'); });
+  cv.addEventListener('pointerleave', function(){ hov = -1; tip.classList.remove('on'); });
+  cv.addEventListener('click', function(e){ var i = nearest(e); if (i >= 0) o.onPick(CD[i][0]); });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ live = es[0].isIntersecting; }).observe(cv);
+  m.live = function(){ return live; };
+  maps.push(m); return m;
 }
-cv.addEventListener('pointermove', function(e){ if (e.pointerType === 'touch') return; var i = nearest(e); if (i !== hov){ hov = i; drawConst(); }
-  if (i >= 0){ tip.textContent = CD[i][0]; tip.style.left = PT[i].x + 'px'; tip.style.top = PT[i].y + 'px'; tip.classList.add('on'); } else tip.classList.remove('on'); });
-cv.addEventListener('pointerleave', function(){ hov = -1; tip.classList.remove('on'); drawConst(); });
-cv.addEventListener('click', function(e){ var i = nearest(e); if (i >= 0){ setCountry(CD[i][0]); } });
-var cio = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){ cvLive = es[0].isIntersecting; }) : null; if (cio) cio.observe(cv);
-(function loop(){ tw++; if (arcT < 1) arcT = Math.min(1, arcT + .035); if (cvLive && CW && (!reduce || arcT < 1)){ PUL.forEach(function(p){ p.t += p.s; if (p.t >= 1){ p.t = 0; p.e = Math.floor(Math.random() * EDG.length); } }); drawConst(); } requestAnimationFrame(loop); })();
-addEventListener('resize', layout);
-if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
-var lg = $('legend'); Object.keys(RCOL).forEach(function(r){ var b = el('button'); b.type = 'button'; var d = el('i'); d.style.background = RCOL[r]; d.style.color = RCOL[r]; b.appendChild(d); b.appendChild(document.createTextNode(r + ' (' + RCOUNT[r] + ')')); b.onclick = function(){ S.filter = S.filter === r ? '' : r; lg.querySelectorAll('button').forEach(function(x){ x.classList.toggle('on', x === b && !!S.filter); }); drawConst(); }; lg.appendChild(b); });
+var homeMap = makeMap($('const'), $('tip'), {home:true, region:function(){ return S.filter; }, onPick:function(n){ setCountry(n); }});
+var voiceMap = makeMap($('vconst'), $('vtip'), {ratio:2.1, region:function(){ return S.vreg; }, hasVoice:function(n){ return !!(VO.byCountry[n] && VO.byCountry[n].length); }, onPick:function(n){ openSpot(n); }});
+(function loop(){ maps.forEach(function(m){ if (m.live() && (!reduce || Math.abs(1) )) m.draw(); }); requestAnimationFrame(loop); })();
+addEventListener('resize', function(){ maps.forEach(function(m){ m.layout(); }); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ maps.forEach(function(m){ m.layout(); }); });
+var lg = $('legend'); Object.keys(RCOL).forEach(function(r){ var b = el('button'); b.type = 'button'; var d = el('i'); d.style.background = RCOL[r]; d.style.color = RCOL[r]; b.appendChild(d); b.appendChild(document.createTextNode(r + ' (' + RCOUNT[r] + ')')); b.onclick = function(){ S.filter = S.filter === r ? '' : r; lg.querySelectorAll('button').forEach(function(x){ x.classList.toggle('on', x === b && !!S.filter); }); homeMap.focus(S.filter); }; lg.appendChild(b); });
 
 /* ----- chapters ----- */
 var CH_ = [
@@ -990,7 +1162,7 @@ $('lbx').onclick = lbClose; $('lb').addEventListener('click', function(e){ if (e
 setPage(0);
 
 /* ----- voice tabs ----- */
-seg('vseg','data-p',function(k){ ['wall','cap'].forEach(function(n){ $('p-' + n).hidden = n !== k; }); if (k === 'cap') S.capSeen = true; });
+seg('vseg','data-p',function(k){ ['wall','cap'].forEach(function(n){ $('p-' + n).hidden = n !== k; }); if (k === 'cap') S.capSeen = true; else voiceMap.layout(); });
 
 /* ----- passport ----- */
 var P = [
@@ -1140,36 +1312,125 @@ function progress(){
   $('jbar').style.width = pct + '%'; $('jtxt').textContent = pct + '% of the journey';
 }
 
-/* ----- wall ----- */
-var REGIONS = Object.keys(RCOL);
-function renderTiles(){
-  var reg = S.region || (S.wall ? CD[BYNAME[S.wall.c]][1] : '') || REGIONS[0];
-  var rb = $('reg'); rb.innerHTML = '';
-  REGIONS.forEach(function(r){ var b = el('button','chip' + (r === reg ? ' on' : ''), r + ' (' + RCOUNT[r] + ')'); b.type = 'button'; b.onclick = function(){ S.region = r; renderTiles(); }; rb.appendChild(b); });
-  var t = $('tiles'); t.innerHTML = '';
-  CD.filter(function(c){ return c[1] === reg; }).forEach(function(c){
-    var mine = S.wall && S.wall.c === c[0];
-    var b = el('button','tile' + (mine ? ' mine' : '') + (S.country === c[0] ? ' you' : '')); b.type = 'button'; b.style.setProperty('--rc', RCOL[reg]); b.appendChild(el('b','',c[0]));
-    b.appendChild(el('small','', mine ? ('\u201c' + (S.wall.t.length > 60 ? S.wall.t.slice(0,60) + '\u2026' : S.wall.t) + '\u201d') : (S.country === c[0] ? 'Your country. Add your voice' : 'Add the first voice')));
-    b.onclick = function(){ openWall(c[0]); }; t.appendChild(b);
-  });
+/* ----- 56 voices: regions, spotlight, writing, quotes ----- */
+function ico(r){
+  var s = sv('svg', {viewBox:'0 0 28 28', width:26, height:26, fill:'none', stroke:'currentColor', 'stroke-width':2, 'stroke-linecap':'round', 'stroke-linejoin':'round'});
+  var P_ = {
+    'Africa': function(){ s.appendChild(sv('circle',{cx:14,cy:14,r:5})); [0,45,90,135,180,225,270,315].forEach(function(a){ var r = a * Math.PI / 180; s.appendChild(sv('line',{x1:14+Math.cos(r)*8,y1:14+Math.sin(r)*8,x2:14+Math.cos(r)*11,y2:14+Math.sin(r)*11})); }); },
+    'Asia': function(){ s.appendChild(sv('polyline',{points:'3,22 10,9 14,15 18,10 25,22'})); s.appendChild(sv('line',{x1:3,y1:22,x2:25,y2:22})); },
+    'Caribbean and Americas': function(){ s.appendChild(sv('path',{d:'M3 12q3.5-5 7 0t7 0 7 0M3 19q3.5-5 7 0t7 0 7 0'})); s.appendChild(sv('circle',{cx:21,cy:6,r:2.5})); },
+    'Europe': function(){ s.appendChild(sv('path',{d:'M4 9h20M6 22h16M8 9v13M14 9v13M20 9v13M4 9l10-5 10 5'})); },
+    'Pacific': function(){ s.appendChild(sv('path',{d:'M6 17a8 8 0 0 1 16 0z'})); s.appendChild(sv('path',{d:'M3 22q2.8-3 5.5 0t5.5 0 5.5 0 5.5 0'})); },
+    'All': function(){ s.appendChild(sv('circle',{cx:14,cy:14,r:10})); s.appendChild(sv('ellipse',{cx:14,cy:14,rx:4.5,ry:10})); s.appendChild(sv('line',{x1:4,y1:14,x2:24,y2:14})); }
+  }; (P_[r] || P_.All)(); return s;
 }
-var wmC = '';
-function openWall(name){
-  wmC = name; $('wm-h').textContent = name; $('wm-p').textContent = 'One thing I want the Commonwealth Youth Council to understand about young people in ' + name + ' is\u2026';
-  $('wm-t').value = (S.wall && S.wall.c === name) ? S.wall.t : ''; $('wm-ok').checked = !!(S.wall && S.wall.c === name && S.wall.ok); $('wm-st').textContent = ''; $('wm').classList.add('open'); setTimeout(function(){ $('wm-t').focus(); }, 50);
+var rsel = $('rsel');
+['All'].concat(Object.keys(RCOL)).forEach(function(r){
+  var b = el('button','rbtn' + (r === 'All' ? ' on' : '')); b.type = 'button'; b.setAttribute('aria-pressed', r === 'All'); b.style.setProperty('--rc', r === 'All' ? '#8fd3f4' : RCOL[r]);
+  var ic = el('span','ri'); ic.appendChild(ico(r)); b.appendChild(ic);
+  var tx = el('span','rt'); tx.appendChild(el('b','', r === 'All' ? 'All regions' : r)); tx.appendChild(el('small','', (r === 'All' ? CD.length : RCOUNT[r]) + ' countries')); b.appendChild(tx);
+  b.onclick = function(){ setVReg(r === 'All' ? '' : r); };
+  rsel.appendChild(b);
+});
+function setVReg(r){
+  S.vreg = r; rsel.querySelectorAll('.rbtn').forEach(function(b,i){ var on = i === 0 ? !r : Object.keys(RCOL)[i-1] === r; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+  voiceMap.focus(r); renderChips(); renderQuotes(); if (S.spot && r && CD[BYNAME[S.spot]][1] !== r) closeSpot();
 }
-$('wm-x').onclick = function(){ $('wm').classList.remove('open'); };
-$('wm').addEventListener('click', function(e){ if (e.target === $('wm')) $('wm').classList.remove('open'); });
-$('wm-save').onclick = function(){
-  var t = $('wm-t').value.trim(); if (!t){ $('wm-st').textContent = 'Write a sentence first.'; return; }
-  S.wall = {c: wmC, t: t, ok: $('wm-ok').checked}; $('wm').classList.remove('open'); renderTiles(); updateSummary(); toast('Your voice is saved. Send it from Say hello.');
+function renderChips(){
+  var box = $('rchips'); box.innerHTML = ''; if (!S.vreg){ box.appendChild(el('span','rhint','Choose a region to zoom in, then pick a country. Gold rings are countries with a shared voice.')); return; }
+  CD.filter(function(c){ return c[1] === S.vreg; }).forEach(function(c){ var b = el('button','chip' + (S.spot === c[0] ? ' on' : '') + (VO.byCountry[c[0]] ? ' hv' : ''), c[0]); b.type = 'button'; b.onclick = function(){ openSpot(c[0]); }; box.appendChild(b); });
+}
+function qcard(v){
+  var d = el('figure','qc'); d.style.setProperty('--rc', RCOL[CD[BYNAME[v.country]] ? CD[BYNAME[v.country]][1] : 'Africa'] || '#0271b8');
+  d.appendChild(el('div','qk','A voice from the Commonwealth')); d.appendChild(el('blockquote','', '\u201c' + v.text + '\u201d'));
+  d.appendChild(el('figcaption','', v.country + ' \u00b7 Shared with permission')); return d;
+}
+function openSpot(name){
+  var i = BYNAME[name]; if (i === undefined) return; var c = CD[i]; S.spot = name;
+  if (S.vreg !== c[1]) setVReg(c[1]); else renderChips();
+  var sp = $('spot'); sp.innerHTML = ''; sp.classList.add('on');
+  var x = el('button','sx','\u00d7'); x.type = 'button'; x.setAttribute('aria-label','Close the spotlight'); x.onclick = closeSpot; sp.appendChild(x);
+  sp.appendChild(el('div','sk','Country spotlight')); sp.appendChild(el('h3','',name)); sp.appendChild(el('div','sr', c[1] + ' \u00b7 Commonwealth member'));
+  sp.appendChild(el('p','sq','What should we understand about young people here?'));
+  var vs = VO.byCountry[name] || [];
+  if (vs.length){ sp.appendChild(el('p','sn','Perspectives shared from ' + name)); vs.slice(0,3).forEach(function(v){ sp.appendChild(qcard(v)); }); }
+  else sp.appendChild(el('p','sn','No voice from ' + name + ' has been shared on this page yet. Yours could be the first.'));
+  var b = el('button','btn gold','Add your voice from ' + (name.length > 18 ? 'here' : name)); b.type = 'button'; b.onclick = function(){ setCountry(name); $('writer').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'center'}); setTimeout(function(){ $('w-text').focus({preventScroll:true}); }, 500); }; sp.appendChild(b);
+}
+function closeSpot(){ S.spot = ''; $('spot').classList.remove('on'); renderChips(); }
+function renderQuotes(){
+  var g = $('qgrid'); g.innerHTML = ''; var list = VO.voices.filter(function(v){ return !S.vreg || (BYNAME[v.country] !== undefined && CD[BYNAME[v.country]][1] === S.vreg); });
+  $('qhead').textContent = S.vreg ? 'Voices from ' + S.vreg : 'Voices from across the Commonwealth';
+  if (!list.length){ g.appendChild(el('p','qempty', VO.voices.length ? 'No shared voice from this region yet.' : 'Voices appear here once they have been shared with permission and read by Irene. Be one of the first.')); return; }
+  list.slice(0,9).forEach(function(v){ g.appendChild(qcard(v)); });
+}
+function renderStats(){
+  var box = $('stats'); box.innerHTML = ''; var cs = {}; VO.voices.forEach(function(v){ cs[v.country] = 1; });
+  var items = [['Contributions received', VO.contributions], ['Countries represented', Object.keys(cs).length], ['Letters to 2028', VO.letters], ['Ideas shared on this page', VO.voices.length]].filter(function(x){ return x[1] !== null && x[1] !== undefined; });
+  var any = VO.voices.length || VO.contributions || VO.letters;
+  if (!any){ box.appendChild(el('p','qempty','The conversation is just beginning. These figures will fill in as voices arrive.')); return; }
+  items.forEach(function(x){ var d = el('div','stat'); d.appendChild(el('b','',String(x[1]))); d.appendChild(el('span','',x[0])); box.appendChild(d); });
+}
+var THEMES = ['Access to meaningful employment','Youth representation','Climate adaptation','Education and skills','Digital access'];
+function renderThemes(){
+  var box = $('themes'); box.innerHTML = ''; var cnt = {}; VO.voices.forEach(function(v){ (v.themes || []).forEach(function(t){ cnt[t] = (cnt[t] || 0) + 1; }); });
+  var have = THEMES.filter(function(t){ return cnt[t]; });
+  box.appendChild(el('h4','','What connects us?')); box.appendChild(el('p','tl2','Different countries. Different realities. Some shared questions.'));
+  var ul = el('div','chips');
+  if (have.length){ have.forEach(function(t){ ul.appendChild(el('span','tag', t + ' \u00b7 ' + cnt[t])); }); box.appendChild(ul); box.appendChild(el('p','tn','Based on the ' + VO.voices.length + ' voice' + (VO.voices.length > 1 ? 's' : '') + ' shared so far. This is a small sample, and it does not speak for all 56 countries.')); }
+  else { THEMES.forEach(function(t){ ul.appendChild(el('span','tag mute', t)); }); box.appendChild(ul); box.appendChild(el('p','tn','These are the themes I am listening for. Patterns will appear here only when real, approved voices support them.')); }
+}
+function loadVoices(){
+  fetch('voices.json?v=' + Date.now(), {cache:'no-store'}).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){
+    if (!j) return; VO.voices = (j.voices || []).filter(function(v){ return v && v.text && v.country && BYNAME[v.country] !== undefined && v.permission !== false; });
+    VO.contributions = typeof j.contributions === 'number' ? j.contributions : null; VO.letters = typeof j.letters === 'number' ? j.letters : null;
+    VO.byCountry = {}; VO.voices.forEach(function(v){ (VO.byCountry[v.country] = VO.byCountry[v.country] || []).push(v); });
+    renderChips(); renderQuotes(); renderStats(); renderThemes();
+  }).catch(function(){});
+}
+function voiceSync(){ var c = S.country || 'my country'; $('wp-c').textContent = c; if (S.country){ $('v-sel').value = S.country; $('l-sel').value = S.country; } }
+
+/* writing panel */
+$('w-text').addEventListener('input', function(){ $('w-cnt').textContent = this.value.length + ' / 500'; });
+function sendRaw(text){ var body = new URLSearchParams(); body.append(FORM.fields.message, text); return fetch(FORM.action, {method:'POST', mode:'no-cors', body: body}); }
+function keepCard(kind){ $('keepx-p').textContent = kind === 'letter' ? 'You have sealed your letter. But have you met the candidate?' : 'You have added your voice. But have you met the candidate?'; $('keepx').hidden = false; document.body.classList.add('kx'); }
+function closeKeep(){ $('keepx').hidden = true; document.body.classList.remove('kx'); }
+$('keepx-x').onclick = closeKeep; $('keepx-go').addEventListener('click', closeKeep);
+$('w-send').onclick = function(){
+  var t = $('w-text').value.trim(), st = $('w-st'), c = S.country || $('v-sel').value;
+  if (!c){ st.className = 'status err'; st.textContent = 'Choose your country first.'; $('v-sel').focus(); return; }
+  if (t.length < 5){ st.className = 'status err'; st.textContent = 'Write a sentence first. A few words is enough.'; $('w-text').focus(); return; }
+  var btn = $('w-send'); btn.disabled = true; btn.textContent = 'Sending\u2026';
+  var msg = 'VOICE FOR THE WALL\nCountry: ' + c + '\nName: ' + ($('w-name').value.trim() || 'not given') + '\nShow with country: ' + ($('w-ok').checked ? 'YES, permission given' : 'NO, not for display') + '\nVoice: ' + t;
+  sendRaw(msg).then(function(){ st.className = 'status ok'; st.textContent = 'Thank you. Your voice from ' + c + ' is on its way to Irene.'; $('w-text').value = ''; $('w-cnt').textContent = '0 / 500'; $('w-ok').checked = false; S.voiceSent = true; $('w-after').hidden = false; renderThemes(); keepCard('voice'); toast('Voice sent. Thank you.'); })
+   .catch(function(){ st.className = 'status err'; st.textContent = 'That did not go through. Please check your connection and try again.'; }).then(function(){ btn.disabled = false; btn.textContent = 'Add my voice'; });
 };
-addEventListener('keydown', function(e){ if (e.key === 'Escape'){ if (vm.classList.contains('open')) vClose(); if ($('lb').classList.contains('open')) lbClose(); $('wm').classList.remove('open'); $('nav').classList.remove('open'); closeMore(); closeCele(); } });
+
+/* the letter to 2028 */
+var envEl = $('env'), letters = 0;
+CD.forEach(function(c){ var o = document.createElement('option'); o.value = c[0]; o.textContent = c[0]; $('l-sel').appendChild(o); });
+$('l-sel').addEventListener('change', function(){ if (this.value) setCountry(this.value); voiceSync(); });
+function envState(s){ $('envcard').className = 'envcard st-' + s; }
+$('env-open').onclick = $('env').onclick = function(){ if ($('envcard').className.indexOf('st-closed') < 0) return; envState('open'); S.capSeen = true; setTimeout(function(){ envState('write'); setTimeout(function(){ $('l-text').focus({preventScroll:true}); }, 600); }, 900); };
+$('l-text').addEventListener('input', function(){ $('l-cnt').textContent = this.value.length + ' / 900'; });
+$('l-send').onclick = function(){
+  var t = $('l-text').value.trim(), st = $('l-st'), c = S.country || $('l-sel').value;
+  if (!c){ st.className = 'status err'; st.textContent = 'Choose your country first.'; $('l-sel').focus(); return; }
+  if (t.length < 5){ st.className = 'status err'; st.textContent = 'Write a few lines first. What do you hope has changed?'; $('l-text').focus(); return; }
+  var btn = $('l-send'); btn.disabled = true; btn.textContent = 'Sealing\u2026'; st.className = 'status'; st.textContent = '';
+  var msg = 'LETTER TO 2028\nCountry: ' + c + '\nName: ' + ($('l-name').value.trim() || 'not given') + '\nLetter: ' + t;
+  sendRaw(msg).then(function(){ letters++; S.letterSent = true; envState('sealed'); $('l-text').value = ''; $('l-cnt').textContent = '0 / 900'; $('caps-n').textContent = letters; setTimeout(function(){ keepCard('letter'); }, 1800); toast('Your letter is in the time capsule.'); celeCheck(); })
+   .catch(function(){ st.className = 'status err'; st.textContent = 'That did not go through. Please check your connection and try again.'; }).then(function(){ btn.disabled = false; btn.textContent = 'Seal and add to the time capsule'; });
+};
+$('l-again').onclick = function(){ envState('closed'); };
+envState('closed');
+loadVoices();
+
+addEventListener('keydown', function(e){ if (e.key === 'Escape'){ if (vm.classList.contains('open')) vClose(); if ($('lb').classList.contains('open')) lbClose(); $('nav').classList.remove('open'); closeMore(); closeCele(); closeSpot(); } });
 
 /* ----- summary + payload ----- */
 function seatList(){ return Object.keys(S.seat).filter(function(k){ return S.seat[k]; }).concat(S.seatOwn.trim() ? [S.seatOwn.trim()] : []); }
-function capVals(){ return [$('cap1').value.trim(), $('cap2').value.trim(), $('cap3').value.trim()]; }
+function capVals(){ return []; }
 function updateSummary(){
   var parts = [], n = nStamps(); if (n) parts.push(n + ' passport stamp' + (n > 1 ? 's' : ''));
   var ans = Object.keys(S.ans).filter(function(k){ return !S.stamps[k] && S.ans[k] && S.ans[k].t; }).length; if (ans) parts.push(ans + ' unstamped note' + (ans > 1 ? 's' : ''));
@@ -1178,7 +1439,7 @@ function updateSummary(){
   if ($('f-text').value.trim()) parts.push('your message');
   $('sumbox').textContent = parts.length ? 'Ready to send: ' + parts.join(', ') + '.' : 'You have not added anything yet. You can start with the passport, the wall or the letter to 2028, or simply write a message.';
 }
-['cap1','cap2','cap3','f-text'].forEach(function(id){ $(id).addEventListener('input', updateSummary); });
+$('f-text').addEventListener('input', updateSummary);
 var reply = $('f-reply'), rw = $('reply-wrap'), st = $('status'), form = $('msg'), send = $('send');
 function compile(){
   var L = []; L.push('Country: ' + (S.country || $('f-country').value || 'not given')); L.push('Name: ' + ($('f-name').value.trim() || 'not given')); L.push('Reply wanted: ' + (reply.checked ? 'Yes, contact: ' + $('f-contact').value.trim() : 'No'));
@@ -1220,7 +1481,7 @@ function discoveries(){
    {done:S.seatOpened, h:'There is an empty chair.', p:'Tap it to see what the office of Vice-Chairperson, Policy and Advocacy really involves.', go:'seat'},
    {done:S.seen.length >= 3, h:'Secret: the map is alive.', p:'Tap three glowing countries and watch the golden line travel from Namibia to each one.', go:'home'},
    {done:S.holdSeen, h:'A promise with dates.', p:'60 days to a role charter. A Follow-Through Review at month nine. Hold me to it.', go:'manifesto', tab:'hold'},
-   {done:S.capSeen || capVals().some(Boolean), h:'Write a letter to December 2028.', p:'Seal a short letter about what should have changed. If I am elected, I will come back to it.', go:'voice', tab:'cap'},
+   {done:S.letterSent || S.voiceSent, h:'Add your voice, or write to December 2028.', p:'Finish one sentence about your country, or seal a letter in the time capsule. If I am elected, I will come back to what you wrote.', go:'voice', tab:'cap'},
    {done:S.pledged, h:'Say hello to Irene.', p:'Type your name, or say it out loud, and watch the pledge come alive.', go:'home', pledge:true},
    {done:S.sent, h:'Last thing: send me a message.', p:'Send your voice straight to me. I read every message.', go:'contact'}
   ];
@@ -1244,9 +1505,29 @@ function scheduleMore(){ nViews++; if (nViews >= 3) setTimeout(showStick, 1500);
 setTimeout(showStick, 20000);
 document.addEventListener('mouseout', function(e){ if (!moreAuto && !e.relatedTarget && e.clientY <= 0 && window.innerWidth > 900){ moreAuto = true; showStick(); setTimeout(openMore, 300); } });
 
+
+/* ----- gentle reminders of the seat ----- */
+var REM = [
+ {t:'Remember the seat we are talking about: Vice-Chairperson, Policy and Advocacy.'},
+ {t:'A journey through the Commonwealth. A closer look at the candidate.'},
+ {t:'Policy That Outlasts Us. CAPACITATE. CONNECT. MULTIPLY.'},
+ {t:'Before you leave, discover what Irene is proposing for this office.', a:'Read the manifesto', go:'manifesto'}
+], remIdx = 0, remViews = 0, remTimer, remHide;
+function maybeRemind(){
+  remViews++; if (remIdx >= REM.length || remViews < 3) return;
+  clearTimeout(remTimer); remTimer = setTimeout(function(){
+    if (!$('cele').hidden || !$('keepx').hidden) return;
+    var r = REM[remIdx++]; remViews = 0; $('remind-t').textContent = r.t; var a = $('remind-a'); a.hidden = !r.a; if (r.a){ a.textContent = r.a + ' \u2192'; a.setAttribute('href', '#' + r.go); a.setAttribute('data-v', r.go); }
+    $('remind').hidden = false; clearTimeout(remHide); remHide = setTimeout(function(){ $('remind').hidden = true; }, 8000);
+  }, 2200);
+}
+$('remind-x').onclick = function(){ $('remind').hidden = true; };
+$('remind-a').addEventListener('click', function(){ $('remind').hidden = true; });
+
 /* ----- start ----- */
-renderStep(); renderTiles(); updLink(); updateSummary(); paintBadges(); progress();
+renderStep(); renderChips(); renderQuotes(); renderStats(); renderThemes(); updLink(); updateSummary(); paintBadges(); progress();
 (function(){ var m = /[?&]c=([^&#]+)/.exec(location.search); if (m){ var want = decodeURIComponent(m[1].replace(/\+/g,' ')).toLowerCase(); var hit = CD.filter(function(c){ return c[0].toLowerCase() === want; })[0]; if (hit) setCountry(hit[0]); } })();
 route();
+
 
 </script></body></html>

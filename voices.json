@@ -1,0 +1,6 @@
+{
+  "note": "Approved voices only. Each entry needs: country (as spelled in the list), text, permission (true), and optional themes taken from: Access to meaningful employment, Youth representation, Climate adaptation, Education and skills, Digital access. 'contributions' and 'letters' are optional running totals; leave null until you have real counts.",
+  "contributions": null,
+  "letters": null,
+  "voices": []
+}
