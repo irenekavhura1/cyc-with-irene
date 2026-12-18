@@ -896,7 +896,7 @@ var CD = [
 ];
 /* ===== CYC with Irene v5 ===== */
 var PREVIEW = false;
-var FORM = { action: 'https://docs.google.com/forms/d/e/1FAIpQLSexUc0JCfWYKM_hQPepcY6H-K9YcKah7NX7WPNkyecLW0aSkA/formResponse', fields: { message: 'entry.1722324133' } };
+var FORM = { action: 'https://docs.google.com/forms/d/e/1FAIpQLSexUc0JCfWYKM_hQPepcY6H-K9YcKah7NX7WPNkyecLW0aSkA/formResponse', fields: { message: 'entry.1722324133', type: 'entry.1919296745', country: 'entry.489905074', name: 'entry.976392932', perm: 'entry.732373564' } };
 function $(id){ return document.getElementById(id); }
 function el(t, cls, txt){ var e = document.createElement(t); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; }
 var NS = 'http://www.w3.org/2000/svg';
@@ -1392,7 +1392,7 @@ function voiceSync(){ var c = S.country || 'my country'; $('wp-c').textContent =
 
 /* writing panel */
 $('w-text').addEventListener('input', function(){ $('w-cnt').textContent = this.value.length + ' / 500'; });
-function sendRaw(text){ var body = new URLSearchParams(); body.append(FORM.fields.message, text); return fetch(FORM.action, {method:'POST', mode:'no-cors', body: body}); }
+function sendRaw(text, o){ o = o || {}; var body = new URLSearchParams(); body.append(FORM.fields.message, text); if (o.type) body.append(FORM.fields.type, o.type); if (o.country) body.append(FORM.fields.country, o.country); if (o.name) body.append(FORM.fields.name, o.name); if (o.perm === true) body.append(FORM.fields.perm, 'Yes, once Irene has read them'); if (o.perm === false) body.append(FORM.fields.perm, 'No, keep private'); return fetch(FORM.action, {method:'POST', mode:'no-cors', body: body}); }
 function keepCard(kind){ $('keepx-p').textContent = kind === 'letter' ? 'You have sealed your letter. But have you met the candidate?' : 'You have added your voice. But have you met the candidate?'; $('keepx').hidden = false; document.body.classList.add('kx'); }
 function closeKeep(){ $('keepx').hidden = true; document.body.classList.remove('kx'); }
 $('keepx-x').onclick = closeKeep; $('keepx-go').addEventListener('click', closeKeep);
@@ -1401,8 +1401,8 @@ $('w-send').onclick = function(){
   if (!c){ st.className = 'status err'; st.textContent = 'Choose your country first.'; $('v-sel').focus(); return; }
   if (t.length < 5){ st.className = 'status err'; st.textContent = 'Write a sentence first. A few words is enough.'; $('w-text').focus(); return; }
   var btn = $('w-send'); btn.disabled = true; btn.textContent = 'Sending\u2026';
-  var msg = 'VOICE FOR THE WALL\nCountry: ' + c + '\nName: ' + ($('w-name').value.trim() || 'not given') + '\nShow with country: ' + ($('w-ok').checked ? 'YES, permission given' : 'NO, not for display') + '\nVoice: ' + t;
-  sendRaw(msg).then(function(){ st.className = 'status ok'; st.textContent = 'Thank you. Your voice from ' + c + ' is on its way to Irene.'; $('w-text').value = ''; $('w-cnt').textContent = '0 / 500'; $('w-ok').checked = false; S.voiceSent = true; $('w-after').hidden = false; renderThemes(); keepCard('voice'); toast('Voice sent. Thank you.'); })
+  var nm = $('w-name').value.trim();
+  sendRaw(t, {type:'Voice for the wall', country:c, name:nm, perm:$('w-ok').checked}).then(function(){ st.className = 'status ok'; st.textContent = 'Thank you. Your voice from ' + c + ' is on its way to Irene.'; $('w-text').value = ''; $('w-cnt').textContent = '0 / 500'; $('w-ok').checked = false; S.voiceSent = true; $('w-after').hidden = false; renderThemes(); keepCard('voice'); toast('Voice sent. Thank you.'); })
    .catch(function(){ st.className = 'status err'; st.textContent = 'That did not go through. Please check your connection and try again.'; }).then(function(){ btn.disabled = false; btn.textContent = 'Add my voice'; });
 };
 
@@ -1418,8 +1418,7 @@ $('l-send').onclick = function(){
   if (!c){ st.className = 'status err'; st.textContent = 'Choose your country first.'; $('l-sel').focus(); return; }
   if (t.length < 5){ st.className = 'status err'; st.textContent = 'Write a few lines first. What do you hope has changed?'; $('l-text').focus(); return; }
   var btn = $('l-send'); btn.disabled = true; btn.textContent = 'Sealing\u2026'; st.className = 'status'; st.textContent = '';
-  var msg = 'LETTER TO 2028\nCountry: ' + c + '\nName: ' + ($('l-name').value.trim() || 'not given') + '\nLetter: ' + t;
-  sendRaw(msg).then(function(){ letters++; S.letterSent = true; envState('sealed'); $('l-text').value = ''; $('l-cnt').textContent = '0 / 900'; $('caps-n').textContent = letters; setTimeout(function(){ keepCard('letter'); }, 1800); toast('Your letter is in the time capsule.'); celeCheck(); })
+  sendRaw(t, {type:'Letter to 2028', country:c, name:$('l-name').value.trim()}).then(function(){ letters++; S.letterSent = true; envState('sealed'); $('l-text').value = ''; $('l-cnt').textContent = '0 / 900'; $('caps-n').textContent = letters; setTimeout(function(){ keepCard('letter'); }, 1800); toast('Your letter is in the time capsule.'); celeCheck(); })
    .catch(function(){ st.className = 'status err'; st.textContent = 'That did not go through. Please check your connection and try again.'; }).then(function(){ btn.disabled = false; btn.textContent = 'Seal and add to the time capsule'; });
 };
 $('l-again').onclick = function(){ envState('closed'); };
@@ -1458,9 +1457,8 @@ form.addEventListener('submit', function(e){
   var body_ = compile(); var has = nStamps() || Object.keys(S.ans).length || seatList().length || S.wall || capVals().some(Boolean) || $('f-text').value.trim();
   if (!has){ say('err', 'Add something first: a stamp, a voice for the wall, a line for 2028 or a message.'); return; }
   if (reply.checked && !$('f-contact').value.trim()){ say('err', 'Please add an email or WhatsApp number so I can reply.'); $('f-contact').focus(); return; }
-  var body = new URLSearchParams(); body.append(FORM.fields.message, body_);
   send.disabled = true; send.textContent = 'Sending\u2026';
-  fetch(FORM.action, {method:'POST', mode:'no-cors', body: body}).then(function(){ S.sent = true; form.reset(); rw.style.display = 'none'; if (S.country) $('f-country').value = S.country; say('ok', 'Thank you. Your message is on its way to Irene.'); updateSummary(); })
+  sendRaw(body_, {type:'Say hello', country:(S.country || $('f-country').value), name:$('f-name').value.trim()}).then(function(){ S.sent = true; form.reset(); rw.style.display = 'none'; if (S.country) $('f-country').value = S.country; say('ok', 'Thank you. Your message is on its way to Irene.'); updateSummary(); })
     .catch(function(){ say('err', 'That did not go through. Please check your connection and try again.'); }).then(function(){ send.disabled = false; send.textContent = 'Send to Irene'; });
 });
 
@@ -1481,7 +1479,7 @@ function discoveries(){
    {done:S.seatOpened, h:'There is an empty chair.', p:'Tap it to see what the office of Vice-Chairperson, Policy and Advocacy really involves.', go:'seat'},
    {done:S.seen.length >= 3, h:'Secret: the map is alive.', p:'Tap three glowing countries and watch the golden line travel from Namibia to each one.', go:'home'},
    {done:S.holdSeen, h:'A promise with dates.', p:'60 days to a role charter. A Follow-Through Review at month nine. Hold me to it.', go:'manifesto', tab:'hold'},
-   {done:S.letterSent || S.voiceSent, h:'Add your voice, or write to December 2028.', p:'Finish one sentence about your country, or seal a letter in the time capsule. If I am elected, I will come back to what you wrote.', go:'voice', tab:'cap'},
+   {done:S.letterSent || S.voiceSent, h:'Add your voice, or write to December 2028.', p:'Finish one sentence about your country, or seal a letter in the time capsule. Each one comes straight to me.', go:'voice', tab:'cap'},
    {done:S.pledged, h:'Say hello to Irene.', p:'Type your name, or say it out loud, and watch the pledge come alive.', go:'home', pledge:true},
    {done:S.sent, h:'Last thing: send me a message.', p:'Send your voice straight to me. I read every message.', go:'contact'}
   ];
